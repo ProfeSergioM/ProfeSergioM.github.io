@@ -580,6 +580,13 @@
   function darker(h, f) { const c = hex(h); return '#' + c.map(v => Math.round(v * f).toString(16).padStart(2, '0')).join(''); }
   GR.darker = darker;
   // ---------- tráfico: sedanes, furgones, camiones rígidos y buses ----------
+  // colores del tráfico (los usan los sprites isométricos y los volúmenes de la vista trasera)
+  GR.COL_AUTOS = {
+    sedan: ['#d8d8e0', '#3060c0', '#c03030', '#e8c840', '#3a9a5a', '#34343c', '#e07020', '#8a2a6a'],
+    furgon: ['#f0f0f0', '#d0d0d8', '#2a5aa8', '#c83a2a'],
+    camion: [['#c03030', '#f0f0f0'], ['#3060c0', '#e8e0d0'], ['#f0c020', '#a0a8b0'], ['#2a8a4a', '#e8e0d0']],
+    bus: ['#f0f0f0', '#3aa0d0', '#e0a020'],
+  };
   GR.buildAutos = function () {
     const sedan = { nx: 14, ny: 6, nz: 5, cx: 7, cy: 3, sub: 2, get(x, y, z) {
       if ((x >= 2 && x <= 3 || x >= 10 && x <= 11) && (y === 0 || y === 5) && z <= 1) return 2;
@@ -611,12 +618,12 @@
       if (x === 33 && z >= 4 && z <= 7) return 1;
       return 0;
     } };
-    const out = {};
+    const out = {}, K = GR.COL_AUTOS;
     const hacer = (m, cols, extra) => { const bs = rot32(m); return cols.map(col => bs.map(b => paint(b, palette([col, '#1c2a40', '#141418', extra || col]), '#0c0c10'))); };
-    out.sedan = hacer(sedan, ['#d8d8e0', '#3060c0', '#c03030', '#e8c840', '#3a9a5a', '#34343c', '#e07020', '#8a2a6a']);
-    out.furgon = hacer(furgon, ['#f0f0f0', '#d0d0d8', '#2a5aa8', '#c83a2a']);
-    out.camion = [['#c03030', '#f0f0f0'], ['#3060c0', '#e8e0d0'], ['#f0c020', '#a0a8b0'], ['#2a8a4a', '#e8e0d0']].map(([cab, caja]) => rot32(camion).map(b => paint(b, palette([cab, '#1c2a40', '#141418', caja]), '#0c0c10')));
-    out.bus = hacer(bus, ['#f0f0f0', '#3aa0d0', '#e0a020'], '#ffffff');
+    out.sedan = hacer(sedan, K.sedan);
+    out.furgon = hacer(furgon, K.furgon);
+    out.camion = K.camion.map(([cab, caja]) => rot32(camion).map(b => paint(b, palette([cab, '#1c2a40', '#141418', caja]), '#0c0c10')));
+    out.bus = hacer(bus, K.bus, '#ffffff');
     return out;
   };
 

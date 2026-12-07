@@ -104,6 +104,7 @@
   const edifCache = new Map();
   let estado = 'cargando', stT = 0, frame = 0;
   let partida = null, cam = null, camPos = { x: 0, y: 0 }, autos = [], ofertas = [], selOf = 0, depAqui = null, resumen = null;
+  let truenoT = 30, relampago = 0;
   let gps = null, gpsSt = { i: 0 }, gpsT = 0, msgs = [], parts = [], lluvia = 0, lluviaT = 0, radioMsgT = -9, mapaZoom = 0, pausaSel = 0;
   let tractoCol = 'rojo';
   let doms = null, empSel = 0, empSub = null, empSubSel = 0, metaVista = false; // domicilios; pantalla de empresa
@@ -133,7 +134,7 @@
     doms = EMP.domicilios(M);
     vista3 = window.VISTA3P.crear({ ctx, W, H, GR, M, N, suelo, DC, decoCelda, decoSprite, autoSpr,
       cam: () => cam, autos: () => autos, gps: () => gps, gpsSt: () => gpsSt, destino, encargo: () => partida && partida.encargo, colorTracto: () => tractoCol, colorEmpresa,
-      dibujarLetrero, dibujarSemaforo, frame: () => frame, parts: () => parts,
+      dibujarLetrero, dibujarSemaforo, frame: () => frame, parts: () => parts, noche, lluvia: () => lluvia, hora: () => partida ? partida.t : 13 * 3600,
       flecha: (pr, ancho) => { const fl = flechaGiro(); if (fl) dibujarFlecha(fl, pr, ancho); } });
     estado = 'titulo'; stT = 0;
     // la cámara del título recorre la costanera de Puerto Montt
@@ -187,7 +188,11 @@
         if (M.chocaEdif(p.x, p.y, 0.4) || M.agua(p.x, p.y)) continue;
         if (M.cruceCerca(p.x, p.y, 14)) continue; // sin postes en las esquinas
         const q = M.enCalzada(p.x, p.y); if (q && q.m < 0.5) continue;
-        l.push({ k: 'poste', x: p.x, y: p.y, r: 0.3, v: 0, eje: e.id, s });
+        // rumbo de la calle (para la cruceta) y dirección hacia la calzada (para el brazo del farol)
+        const p2 = N.posEje(e, Math.min(s + 1, e.len), off, {}), c0 = N.posEje(e, s, 0, {});
+        let tx = p2.x - p.x, ty = p2.y - p.y; const tl = Math.hypot(tx, ty) || 1; tx /= tl; ty /= tl;
+        let ax = c0.x - p.x, ay = c0.y - p.y; const al = Math.hypot(ax, ay) || 1; ax /= al; ay /= al;
+        l.push({ k: 'poste', x: p.x, y: p.y, r: 0.3, v: 0, eje: e.id, s, tx, ty, ax, ay });
       }
     }
     decoCache.set(k, l);
@@ -425,6 +430,7 @@
     if (P('radioAtras') && estado !== 'titulo') { RADIO.anterior(); radioMsgT = stT; }
     if (estado === 'titulo') actTitulo(dt);
     else if (estado === 'manejo') actManejo(dt);
+    if (estado !== 'manejo' && AU.entorno) { AU.entorno(null); AU.others([]); }
     else if (estado === 'bolsa') actBolsa();
     else if (estado === 'entrega') { if (P('accion') || P('up') || P('right')) { estado = 'manejo'; msg(TACTIL ? 'PEDIDOS: VER MÁS ENCARGOS' : 'ESPACIO: VER MÁS PEDIDOS', 2.5, 'small'); } }
     else if (estado === 'empresa') actEmpresa();
@@ -466,7 +472,7 @@
     if (P('pausa')) { estado = 'pausa'; pausaSel = 0; return; }
     if (P('mapa')) { estado = 'mapa'; return; }
     if (P('empresa')) { estado = 'empresa'; empSel = EMP.veh(partida).tier; empSub = null; AU.blip(); return; }
-    if (P('bocina')) AU.bocina();
+    if (P('bocina')) AU.bocinaDe(cam.tipo);
     if (P('camara')) {
       vista = vista === 'iso' ? '3p' : 'iso'; if (vista3) vista3.reiniciar();
       try { localStorage.setItem('fletesVista', vista); } catch (e) { /* sin almacenamiento */ }
@@ -480,7 +486,10 @@
       else { msg('¡' + h.t + '!', 4, 'big', 'VALOR DE LA EMPRESA ' + C.fmt(EMP.valor(partida))); AU.jingle('win'); guardar(); }
     }
     lluviaT -= dt;
-    if (lluviaT <= 0) { lluviaT = rnd(60, 180); lluvia = Math.random() < 0.35 ? 1 : 0; AU.rain(lluvia > 0); }
+    if (lluviaT <= 0) { lluviaT = rnd(60, 180); lluvia = Math.random() < 0.35 ? 1 : 0; AU.rain(lluvia > 0); truenoT = rnd(15, 50); }
+    // tormenta: de vez en cuando un relámpago, y el trueno llega después (más tarde si cae lejos)
+    if (lluvia) { truenoT -= dt; if (truenoT <= 0) { truenoT = rnd(30, 90); const lejos = Math.random() * 2.5; relampago = lejos < 1 ? 1 : 0.5; AU.thunder(lejos); } }
+    relampago = Math.max(0, relampago - dt * 2.5);
     // física a 120 Hz
     acc += dt;
     while (acc >= DT) {
@@ -523,6 +532,7 @@
     // sonidos de cabina
     const vel = Math.abs(cam.v);
     { const mo = N.ficha(cam).motor; AU.motor = mo; AU.car(!!mo, cam.rpm, cam.gas, 0, cam.fuera && vel > 1); }
+    sonidoEntorno(dt, vel);
     AU.motorVol = RADIO.estado === 'sonando' && RADIO.actual() && !RADIO.actual().interna ? 0.55 : 1;
     if (cam.freno && vel > 4 && EMP.veh(partida).tier >= 5) frenoAire = 1; else if (frenoAire && vel < 0.5) { frenoAire = 0; AU.aire(); }
     if (cam.atras && vel > 0.2 && stT - ultAtras > 0.9) { ultAtras = stT; AU.retroceso(); }
@@ -571,13 +581,34 @@
     const tx = mx + Math.cos(cam.a) * ade, ty = my + Math.sin(cam.a) * ade;
     camPos.x += (tx - camPos.x) * Math.min(1, dt * 3); camPos.y += (ty - camPos.y) * Math.min(1, dt * 3);
   }
+  // ---------- sonido del entorno y del tráfico ----------
+  let aguaT = 0, aguaCerca = false;
+  function sonidoEntorno(dt, vel) {
+    if (!AU.ctx) return;
+    if ((aguaT -= dt) <= 0) { aguaT = 1; aguaCerca = false; for (let k = 0; k < 8 && !aguaCerca; k++) { const a = k / 8 * Math.PI * 2; if (M.agua(cam.x + Math.cos(a) * 140, cam.y + Math.sin(a) * 140)) aguaCerca = true; } }
+    const ter = M.terreno(cam.x, cam.y), expuesto = cam.tipo === 'bici' || cam.tipo === 'moto';
+    AU.entorno({ dt, v: vel, expuesto, cabina: !expuesto, lluvia: lluvia > 0, fuera: !!cam.fuera, dia: 1 - noche() / 0.7,
+      urbano: ter === MU.TER.URBANO || ter === MU.TER.INDUSTRIA, agua: aguaCerca, bici: cam.tipo === 'bici' ? { pedal: cam.gas > 0 } : null });
+    // los 4 vehículos más cercanos se oyen: volumen por distancia, a qué lado están y efecto Doppler
+    const ca = Math.cos(cam.a), sa = Math.sin(cam.a), rx = vista === '3p' ? -sa : Math.SQRT1_2, ry = vista === '3p' ? ca : -Math.SQRT1_2;
+    const cerca = [];
+    for (const a of autos) { if (a.saliendo) continue; const d = Math.hypot(a.x - cam.x, a.y - cam.y); if (d < 75) cerca.push([d, a]); }
+    cerca.sort((p, q) => p[0] - q[0]);
+    AU.others(cerca.slice(0, 4).map(([d, a]) => {
+      const dPrev = a._dSon != null ? a._dSon : d; a._dSon = d;
+      const acerca = Math.max(-30, Math.min(30, (dPrev - d) / Math.max(dt, 1e-3)));
+      const grande = a.tipo === 'camion' || a.tipo === 'bus';
+      return { car: a, rpm: Math.min(1, 0.15 + a.v / 22), vol: 0.05 * Math.pow(1 - d / 75, 2) * (grande ? 1.4 : 1), grave: grande,
+        pan: Math.max(-1, Math.min(1, ((a.x - cam.x) * rx + (a.y - cam.y) * ry) / Math.max(6, d))), dop: 1 + acerca / 340 };
+    }));
+  }
   function entregar(d) {
     const litros = cam.combustible - (partida.encargo.litros0 || 0);
     const enc = partida.encargo;
     resumen = Object.assign(EMP.entregar(partida, litros), { dep: d, rem: enc.rem });
     N.ponerRemolque(cam, false);
     gps = null;
-    AU.jingle('win'); AU.aire();
+    AU.jingle('win'); AU.cobrar(); if (EMP.veh(partida).tier >= 5) AU.aire();
     estado = 'entrega'; stT = 0;
     guardar();
   }
@@ -697,9 +728,9 @@
     efectos((x, y) => proj(x, y));
   }
   // noche y lluvia (en las dos vistas). aPantalla(x, y): punto del mundo en la pantalla, o null
-  function efectos(aPantalla) {
+  function efectos(aPantalla, sinNoche) { // la vista trasera oscurece sus propios colores (sinNoche)
     const n = noche();
-    if (n > 0) {
+    if (n > 0 && !sinNoche) {
       ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = `rgba(${Math.round(255 - n * 190)},${Math.round(255 - n * 175)},${Math.round(255 - n * 110)},1)`; ctx.fillRect(0, 0, W, H);
       ctx.globalCompositeOperation = 'lighter';
       const foco = cam && estado !== 'titulo' && aPantalla(cam.x + Math.cos(cam.a) * 14, cam.y + Math.sin(cam.a) * 14);
@@ -712,6 +743,7 @@
     }
     if (lluvia && estado !== 'titulo') {
       ctx.fillStyle = 'rgba(30,40,70,0.18)'; ctx.fillRect(0, 0, W, H);
+      if (relampago > 0) { ctx.fillStyle = `rgba(230,236,255,${(relampago * relampago * 0.55).toFixed(2)})`; ctx.fillRect(0, 0, W, H); }
       ctx.strokeStyle = 'rgba(180,200,255,0.5)'; ctx.lineWidth = 1; ctx.beginPath();
       for (let i = 0; i < 90; i++) { const sx = (GR.hash(i, 3) * W + frame * 3 + i * 7) % (W + 40) - 20, sy = (GR.hash(i, 9) * H + frame * 8 * (0.8 + GR.hash(i, 5) * 0.5)) % (H + 20) - 10; ctx.moveTo(sx | 0, sy | 0); ctx.lineTo((sx - 3) | 0, (sy + 7) | 0); }
       ctx.stroke();
@@ -1126,7 +1158,7 @@
     if (estado === 'cargando') { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); T('CARGANDO MAPA…'.replace('…', '...'), W / 2, H / 2, { color: '#05d9e8', align: 'center' }); return; }
     if (estado === 'mapa') { dibujarMapa(); dibujarMsgs(); }
     else {
-      if (vista === '3p' && estado !== 'titulo' && cam) { vista3.dibujar(dtCuadro); efectos((x, y) => vista3.pantalla(x, y, 0)); }
+      if (vista === '3p' && estado !== 'titulo' && cam) { vista3.dibujar(dtCuadro); efectos((x, y) => vista3.pantalla(x, y, 0), true); }
       else dibujarMundo();
       if (estado === 'titulo') { dibujarTitulo(); }
       else {
