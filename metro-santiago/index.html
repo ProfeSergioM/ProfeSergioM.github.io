@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Metro de Santiago — diseña la red</title>
+<meta name="description" content="Simulador de diseño y gestión de la red de Metro de Santiago desde 1969, con datos reales de población, empleo y la red real como referencia.">
+<meta name="google-adsense-account" content="ca-pub-6113562135089306">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="mapa"></canvas>
+
+<header id="barra">
+  <div class="marca"><span class="logo">M</span><b>Metro</b> de Santiago</div>
+  <button id="nivel" title="Cambiar el nivel de detalle de la pantalla"></button>
+  <div class="fecha" id="fecha">—</div>
+  <div class="vel" id="vel">
+    <button data-v="0" title="Pausa (Espacio)">⏸</button><button data-v="1" title="1 mes por segundo">▶</button><button data-v="2" title="3 meses por segundo">▶▶</button><button data-v="3" title="1 año por segundo">▶▶▶</button>
+  </div>
+  <div class="dato"><small>Caja</small><b id="caja">—</b></div>
+  <div class="dato solo-experto"><small>Presupuesto anual</small><b id="pres">—</b></div>
+  <div class="dato"><small>Aprobación</small><b id="rep">—</b></div>
+  <div class="dato"><small id="viajesTxt">Viajes/día</small><b id="viajes">—</b></div>
+  <div class="dato meta"><small id="metaTxt">Meta</small><b id="metaVal">—</b></div>
+</header>
+
+<aside id="herr">
+  <div class="grupo">
+    <button data-h="mirar" class="act" title="Mirar y seleccionar (1)">✋<span>Mirar</span></button>
+    <button data-h="nueva" title="Trazar una línea nueva (2)">＋<span>Nueva línea</span></button>
+    <button data-h="extender" title="Extender una línea desde su terminal (3)">↦<span>Extender</span></button>
+  </div>
+  <div class="grupo" id="tipos">
+    <small>Tipo de obra</small>
+    <button data-t="tunel" class="act" title="Subterráneo: caro pero no molesta a nadie" data-n="🚇 Subterráneo" data-x="Túnel">Túnel</button>
+    <button data-t="viaducto" title="Elevado: barato fuera del centro, carísimo en zonas densas" data-n="🌉 Elevado" data-x="Viaducto">Viaducto</button>
+    <button data-t="superficie" title="Trinchera o superficie: lo más barato si hay espacio" data-n="🛤️ A nivel" data-x="Trinchera">Trinchera</button>
+  </div>
+  <div class="grupo" id="capas">
+    <small>Mapa</small>
+    <button data-c="pob" class="act">Población</button>
+    <button data-c="emp">Empleos</button>
+    <button data-c="sin" class="solo-experto">Sin metro</button>
+    <button data-c="carga" class="solo-experto">Carga punta</button>
+    <button data-c="afluencia" class="solo-experto">Afluencia</button>
+    <button data-c="nada">Limpio</button>
+  </div>
+  <div class="grupo">
+    <label><input type="checkbox" id="verReal" checked> <span id="verRealTxt">Red real</span></label>
+    <label class="solo-experto"><input type="checkbox" id="verPlan"> Plan futuro</label>
+  </div>
+</aside>
+
+<aside id="panel">
+  <nav id="pestanas">
+    <button data-p="red" class="act">Red</button><button data-p="obras">Obras</button><button data-p="noticias">Noticias</button><button data-p="comparar" class="solo-experto">Comparar</button>
+  </nav>
+  <div id="contenido"></div>
+</aside>
+
+<div id="trazo" hidden></div>
+<div id="tip" hidden></div>
+<div id="aviso" hidden></div>
+<div id="modal" hidden><div class="caja" id="modalCaja"></div></div>
+
+<script src="datos/ciudad.js"></script>
+<script src="datos/referencia.js"></script>
+<script src="nucleo.js"></script>
+<script src="red-real.js"></script>
+<script src="dibujo.js"></script>
+<script src="juego.js"></script>
+<script defer src="../volver.js" data-pos="bottom-left"></script>
+<script defer src="../publicidad.js"></script>
+</body>
+</html>
