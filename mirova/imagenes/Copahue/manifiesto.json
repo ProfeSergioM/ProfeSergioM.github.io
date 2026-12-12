@@ -1,38 +1,38 @@
 {
  "Copahue_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_VRP.png",
-  "last_modified": "Wed, 04 Nov 2026 02:36:32 GMT",
-  "bytes": 114660,
-  "capturado_utc": "2026-11-04T03:13:29"
+  "last_modified": "Sat, 12 Dec 2026 11:30:02 GMT",
+  "bytes": 112893,
+  "capturado_utc": "2026-12-12T11:37:56"
  },
  "Copahue_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_logVRP.png",
-  "last_modified": "Wed, 04 Nov 2026 02:36:35 GMT",
-  "bytes": 143783,
-  "capturado_utc": "2026-11-04T03:13:30"
+  "last_modified": "Sat, 12 Dec 2026 11:30:05 GMT",
+  "bytes": 141998,
+  "capturado_utc": "2026-12-12T11:37:57"
  },
  "Copahue_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_Dist.png",
-  "last_modified": "Wed, 04 Nov 2026 02:36:42 GMT",
-  "bytes": 113999,
-  "capturado_utc": "2026-11-04T03:13:31"
+  "last_modified": "Sat, 12 Dec 2026 11:30:13 GMT",
+  "bytes": 112391,
+  "capturado_utc": "2026-12-12T11:37:58"
  },
  "Copahue_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Copahue/Copahue_MODIS_Latest10NTI.png",
-  "last_modified": "Wed, 04 Nov 2026 02:36:24 GMT",
-  "bytes": 103382,
-  "capturado_utc": "2026-11-04T03:13:32"
+  "last_modified": "Sat, 12 Dec 2026 10:04:21 GMT",
+  "bytes": 102989,
+  "capturado_utc": "2026-12-12T11:37:59"
  },
  "Copahue_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Copahue/Copahue_VIIRS750_Latest10NTI.png",
-  "last_modified": "Tue, 03 Nov 2026 08:57:30 GMT",
-  "bytes": 272065,
-  "capturado_utc": "2026-11-03T10:01:47"
+  "last_modified": "Sat, 12 Dec 2026 10:26:23 GMT",
+  "bytes": 244764,
+  "capturado_utc": "2026-12-12T11:38:00"
  },
  "Copahue_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Copahue/Copahue_VIIRS375_Latest10NTI.png",
-  "last_modified": "Tue, 03 Nov 2026 08:56:47 GMT",
-  "bytes": 436715,
-  "capturado_utc": "2026-11-03T10:01:48"
+  "last_modified": "Sat, 12 Dec 2026 11:29:54 GMT",
+  "bytes": 387168,
+  "capturado_utc": "2026-12-12T11:38:01"
  }
 }

@@ -5733,3 +5733,6 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-11-03T20:00:01,357150,Puyehue-Cordon Caulle,VIIRS375,0,0.00,1,sin anomalia,2026-11-03T23:15:03,latest.php,
 2026-11-03T20:00:01,357150,Puyehue-Cordon Caulle,VIIRS750,0,0.00,1,sin anomalia,2026-11-03T23:15:03,latest.php,
 2026-11-04T00:55:00,357150,Puyehue-Cordon Caulle,MODIS,0,0.00,1,sin anomalia,2026-11-04T03:12:43,latest.php,
+2026-12-12T05:30:01,357150,Puyehue-Cordon Caulle,VIIRS375,0,0.00,1,sin anomalia,2026-12-12T11:37:11,latest.php,
+2026-12-12T06:12:02,357150,Puyehue-Cordon Caulle,VIIRS750,0,0.00,1,sin anomalia,2026-12-12T11:37:11,latest.php,
+2026-12-12T08:15:00,357150,Puyehue-Cordon Caulle,MODIS,0,0.00,1,sin anomalia,2026-12-12T11:37:11,latest.php,
