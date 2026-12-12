@@ -88,11 +88,19 @@ class Integracion(unittest.TestCase):
         self.assertFalse((self.tmp / "datos" / "Chaiten.csv").exists())
 
     def test_resumen_y_grafico(self):
+        # Fechas relativas al reloj: una anomalía de hace 2 días (dentro de la
+        # ventana de 30 días) y otra de hace 60 días (fuera). Así la prueba no
+        # depende del día en que corre.
+        from datetime import timedelta
+        ahora = datetime.now(timezone.utc)
+        fila = "<tr><td>{:%d-%b-%Y %H:%M:%S}</td><td>357120</td><td>Villarrica</td><td>{}</td><td>0.8</td><td>VIIRS375</td></tr>"
+        self.html.write_text("<table><tbody>" + fila.format(ahora - timedelta(days=2), 12.5)
+                             + fila.format(ahora - timedelta(days=60), 4.0) + "</tbody></table>", encoding="utf-8")
         volcanes = mm.elegir_volcanes(self.todos, self.seg, ["Villarrica"])
         mm.cmd_actualizar(self.tmp, volcanes, con_imagenes=False, archivar=False, html_local=self.html)
         estado = mm.cmd_resumen(self.tmp, volcanes, 30)
         info = estado["volcanes"]["Villarrica"]
-        self.assertEqual(info["anomalias_ventana"], 1 if datetime.now(timezone.utc).year == 2026 else 0)
+        self.assertEqual(info["anomalias_ventana"], 1, "sólo la anomalía de hace 2 días cae en la ventana")
         self.assertTrue((self.tmp / "datos" / "estado.json").exists())
         salidas = mm.cmd_graficar(self.tmp, volcanes, [30, 365])
         self.assertTrue(salidas[0].exists() and salidas[0].stat().st_size > 10_000)
