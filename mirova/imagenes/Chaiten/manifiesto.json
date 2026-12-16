@@ -1,21 +1,21 @@
 {
  "Chaiten_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_VRP.png",
-  "last_modified": "Wed, 16 Dec 2026 11:07:19 GMT",
-  "bytes": 103967,
-  "capturado_utc": "2026-12-16T13:44:53"
+  "last_modified": "Wed, 16 Dec 2026 21:55:56 GMT",
+  "bytes": 103949,
+  "capturado_utc": "2026-12-16T22:11:00"
  },
  "Chaiten_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_logVRP.png",
-  "last_modified": "Wed, 16 Dec 2026 11:07:22 GMT",
-  "bytes": 139095,
-  "capturado_utc": "2026-12-16T13:44:54"
+  "last_modified": "Wed, 16 Dec 2026 21:56:00 GMT",
+  "bytes": 138505,
+  "capturado_utc": "2026-12-16T22:11:01"
  },
  "Chaiten_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_Dist.png",
-  "last_modified": "Wed, 16 Dec 2026 11:07:28 GMT",
-  "bytes": 105318,
-  "capturado_utc": "2026-12-16T13:44:55"
+  "last_modified": "Wed, 16 Dec 2026 21:56:08 GMT",
+  "bytes": 105337,
+  "capturado_utc": "2026-12-16T22:11:03"
  },
  "Chaiten_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Chaiten/Chaiten_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Chaiten_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Chaiten/Chaiten_VIIRS750_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 09:29:59 GMT",
-  "bytes": 223030,
-  "capturado_utc": "2026-12-16T13:44:57"
+  "last_modified": "Wed, 16 Dec 2026 21:55:48 GMT",
+  "bytes": 222517,
+  "capturado_utc": "2026-12-16T22:11:05"
  },
  "Chaiten_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Chaiten/Chaiten_VIIRS375_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 09:53:58 GMT",
+  "last_modified": "Wed, 16 Dec 2026 22:02:50 GMT",
   "bytes": 365906,
-  "capturado_utc": "2026-12-16T13:44:58"
+  "capturado_utc": "2026-12-16T22:11:06"
  }
 }
