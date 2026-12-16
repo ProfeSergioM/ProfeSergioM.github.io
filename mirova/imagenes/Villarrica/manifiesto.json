@@ -1,38 +1,38 @@
 {
  "Villarrica_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Villarrica/Villarrica_COMB_VRP.png",
-  "last_modified": "Tue, 15 Dec 2026 01:53:13 GMT",
-  "bytes": 104858,
-  "capturado_utc": "2026-12-15T05:38:45"
+  "last_modified": "Wed, 16 Dec 2026 01:01:48 GMT",
+  "bytes": 104822,
+  "capturado_utc": "2026-12-16T02:14:34"
  },
  "Villarrica_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Villarrica/Villarrica_COMB_logVRP.png",
-  "last_modified": "Tue, 15 Dec 2026 01:53:14 GMT",
-  "bytes": 136221,
-  "capturado_utc": "2026-12-15T05:38:46"
+  "last_modified": "Wed, 16 Dec 2026 01:01:49 GMT",
+  "bytes": 136271,
+  "capturado_utc": "2026-12-16T02:14:35"
  },
  "Villarrica_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Villarrica/Villarrica_COMB_Dist.png",
-  "last_modified": "Tue, 15 Dec 2026 01:53:19 GMT",
-  "bytes": 105235,
-  "capturado_utc": "2026-12-15T05:38:48"
+  "last_modified": "Wed, 16 Dec 2026 01:01:55 GMT",
+  "bytes": 105362,
+  "capturado_utc": "2026-12-16T02:14:36"
  },
  "Villarrica_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Villarrica/Villarrica_MODIS_Latest10NTI.png",
-  "last_modified": "Tue, 15 Dec 2026 01:53:07 GMT",
-  "bytes": 100271,
-  "capturado_utc": "2026-12-15T05:38:49"
+  "last_modified": "Wed, 16 Dec 2026 01:01:42 GMT",
+  "bytes": 99822,
+  "capturado_utc": "2026-12-16T02:14:38"
  },
  "Villarrica_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Villarrica/Villarrica_VIIRS750_Latest10NTI.png",
-  "last_modified": "Mon, 14 Dec 2026 23:14:06 GMT",
-  "bytes": 229251,
-  "capturado_utc": "2026-12-15T05:38:50"
+  "last_modified": "Tue, 15 Dec 2026 23:06:09 GMT",
+  "bytes": 227126,
+  "capturado_utc": "2026-12-16T02:14:39"
  },
  "Villarrica_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Villarrica/Villarrica_VIIRS375_Latest10NTI.png",
-  "last_modified": "Tue, 15 Dec 2026 00:06:13 GMT",
-  "bytes": 383840,
-  "capturado_utc": "2026-12-15T05:38:51"
+  "last_modified": "Tue, 15 Dec 2026 23:37:06 GMT",
+  "bytes": 381687,
+  "capturado_utc": "2026-12-16T02:14:41"
  }
 }
