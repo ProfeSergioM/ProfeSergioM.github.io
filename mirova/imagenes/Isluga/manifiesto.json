@@ -1,27 +1,27 @@
 {
  "Isluga_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Isluga/Isluga_COMB_VRP.png",
-  "last_modified": "Wed, 16 Dec 2026 21:26:30 GMT",
-  "bytes": 138503,
-  "capturado_utc": "2026-12-16T22:09:42"
+  "last_modified": "Wed, 16 Dec 2026 22:50:58 GMT",
+  "bytes": 138823,
+  "capturado_utc": "2026-12-17T02:45:57"
  },
  "Isluga_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Isluga/Isluga_COMB_logVRP.png",
-  "last_modified": "Wed, 16 Dec 2026 21:26:34 GMT",
-  "bytes": 162879,
-  "capturado_utc": "2026-12-16T22:09:43"
+  "last_modified": "Wed, 16 Dec 2026 22:50:59 GMT",
+  "bytes": 162951,
+  "capturado_utc": "2026-12-17T02:45:59"
  },
  "Isluga_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Isluga/Isluga_COMB_Dist.png",
-  "last_modified": "Wed, 16 Dec 2026 21:26:43 GMT",
-  "bytes": 126483,
-  "capturado_utc": "2026-12-16T22:09:44"
+  "last_modified": "Wed, 16 Dec 2026 22:51:04 GMT",
+  "bytes": 126691,
+  "capturado_utc": "2026-12-17T02:46:00"
  },
  "Isluga_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Isluga/Isluga_MODIS_Latest10NTI.png",
-  "last_modified": "Tue, 15 Dec 2026 23:28:47 GMT",
-  "bytes": 98898,
-  "capturado_utc": "2026-12-16T02:13:31"
+  "last_modified": "Wed, 16 Dec 2026 22:50:52 GMT",
+  "bytes": 97694,
+  "capturado_utc": "2026-12-17T02:46:01"
  },
  "Isluga_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Isluga/Isluga_VIIRS750_Latest10NTI.png",
@@ -31,8 +31,8 @@
  },
  "Isluga_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Isluga/Isluga_VIIRS375_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 21:26:22 GMT",
-  "bytes": 392939,
-  "capturado_utc": "2026-12-16T22:09:48"
+  "last_modified": "Wed, 16 Dec 2026 22:17:55 GMT",
+  "bytes": 393515,
+  "capturado_utc": "2026-12-17T02:46:04"
  }
 }

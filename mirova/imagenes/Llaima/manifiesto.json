@@ -1,38 +1,38 @@
 {
  "Llaima_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Llaima/Llaima_COMB_VRP.png",
-  "last_modified": "Wed, 16 Dec 2026 21:53:19 GMT",
-  "bytes": 103671,
-  "capturado_utc": "2026-12-16T22:10:38"
+  "last_modified": "Wed, 16 Dec 2026 23:10:38 GMT",
+  "bytes": 103575,
+  "capturado_utc": "2026-12-17T02:46:54"
  },
  "Llaima_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Llaima/Llaima_COMB_logVRP.png",
-  "last_modified": "Wed, 16 Dec 2026 21:53:22 GMT",
-  "bytes": 134063,
-  "capturado_utc": "2026-12-16T22:10:39"
+  "last_modified": "Wed, 16 Dec 2026 23:10:42 GMT",
+  "bytes": 133830,
+  "capturado_utc": "2026-12-17T02:46:55"
  },
  "Llaima_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Llaima/Llaima_COMB_Dist.png",
-  "last_modified": "Wed, 16 Dec 2026 21:53:31 GMT",
-  "bytes": 106721,
-  "capturado_utc": "2026-12-16T22:10:40"
+  "last_modified": "Wed, 16 Dec 2026 23:10:52 GMT",
+  "bytes": 107196,
+  "capturado_utc": "2026-12-17T02:46:56"
  },
  "Llaima_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Llaima/Llaima_MODIS_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 09:20:56 GMT",
-  "bytes": 97957,
-  "capturado_utc": "2026-12-16T13:44:37"
+  "last_modified": "Wed, 16 Dec 2026 22:46:26 GMT",
+  "bytes": 97880,
+  "capturado_utc": "2026-12-17T02:46:58"
  },
  "Llaima_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Llaima/Llaima_VIIRS750_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 21:53:10 GMT",
-  "bytes": 224989,
-  "capturado_utc": "2026-12-16T22:10:42"
+  "last_modified": "Wed, 16 Dec 2026 22:49:11 GMT",
+  "bytes": 224445,
+  "capturado_utc": "2026-12-17T02:46:59"
  },
  "Llaima_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Llaima/Llaima_VIIRS375_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 21:31:41 GMT",
-  "bytes": 371112,
-  "capturado_utc": "2026-12-16T22:10:44"
+  "last_modified": "Wed, 16 Dec 2026 23:10:30 GMT",
+  "bytes": 350042,
+  "capturado_utc": "2026-12-17T02:47:01"
  }
 }
