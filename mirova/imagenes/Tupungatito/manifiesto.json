@@ -1,21 +1,21 @@
 {
  "Tupungatito_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Tupungatito/Tupungatito_COMB_VRP.png",
-  "last_modified": "Wed, 16 Dec 2026 22:48:41 GMT",
-  "bytes": 139742,
-  "capturado_utc": "2026-12-17T02:46:21"
+  "last_modified": "Thu, 17 Dec 2026 08:57:46 GMT",
+  "bytes": 139859,
+  "capturado_utc": "2026-12-17T09:39:35"
  },
  "Tupungatito_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Tupungatito/Tupungatito_COMB_logVRP.png",
-  "last_modified": "Wed, 16 Dec 2026 22:48:42 GMT",
-  "bytes": 168018,
-  "capturado_utc": "2026-12-17T02:46:23"
+  "last_modified": "Thu, 17 Dec 2026 08:57:50 GMT",
+  "bytes": 168072,
+  "capturado_utc": "2026-12-17T09:39:36"
  },
  "Tupungatito_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Tupungatito/Tupungatito_COMB_Dist.png",
-  "last_modified": "Wed, 16 Dec 2026 22:48:47 GMT",
-  "bytes": 131468,
-  "capturado_utc": "2026-12-17T02:46:24"
+  "last_modified": "Thu, 17 Dec 2026 08:57:59 GMT",
+  "bytes": 131592,
+  "capturado_utc": "2026-12-17T09:39:37"
  },
  "Tupungatito_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Tupungatito/Tupungatito_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Tupungatito_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Tupungatito/Tupungatito_VIIRS750_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 21:56:40 GMT",
-  "bytes": 231699,
-  "capturado_utc": "2026-12-16T22:10:11"
+  "last_modified": "Thu, 17 Dec 2026 08:57:38 GMT",
+  "bytes": 223607,
+  "capturado_utc": "2026-12-17T09:39:39"
  },
  "Tupungatito_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Tupungatito/Tupungatito_VIIRS375_Latest10NTI.png",
-  "last_modified": "Wed, 16 Dec 2026 22:12:20 GMT",
-  "bytes": 362217,
-  "capturado_utc": "2026-12-17T02:46:28"
+  "last_modified": "Thu, 17 Dec 2026 08:55:36 GMT",
+  "bytes": 354703,
+  "capturado_utc": "2026-12-17T09:39:40"
  }
 }
