@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-18T17:53:34",
+ "generado_utc": "2026-12-18T21:54:17",
  "dias_ventana": 30,
  "volcanes": {
   "Isluga": {
@@ -237,8 +237,8 @@
    "archivo_csv": "datos/Nevados_de_Chillan.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357070",
    "limite_km": 5.0,
-   "lecturas_totales": 5480,
-   "lecturas_firms": 155,
+   "lecturas_totales": 5481,
+   "lecturas_firms": 156,
    "lecturas_ventana": 36,
    "anomalias_ventana": 9,
    "detecciones_fuera_radio_ventana": 1,
@@ -255,10 +255,10 @@
     "clasificacion": "moderada"
    },
    "tendencia": "anomalías recientes sin antecedente en la ventana",
-   "firms_ventana": 25,
+   "firms_ventana": 26,
    "firms_ultima": {
-    "fecha_utc": "2026-12-16T18:17:00",
-    "frp_mw": 30.25
+    "fecha_utc": "2026-12-18T18:23:00",
+    "frp_mw": 19.64
    },
    "firms_maximo_mw": 57.66,
    "sensores": {
