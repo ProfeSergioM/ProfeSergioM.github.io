@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-18T12:34:30",
+ "generado_utc": "2026-12-18T17:53:34",
  "dias_ventana": 30,
  "volcanes": {
   "Isluga": {
@@ -157,9 +157,9 @@
    "archivo_csv": "datos/Tupungatito.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357010",
    "limite_km": 7.0,
-   "lecturas_totales": 279,
+   "lecturas_totales": 280,
    "lecturas_firms": 0,
-   "lecturas_ventana": 36,
+   "lecturas_ventana": 37,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 0,
    "ultima_anomalia": null,
@@ -170,8 +170,8 @@
    "firms_maximo_mw": null,
    "sensores": {
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-17T19:36:01",
-     "lecturas": 87
+     "ultima_lectura_utc": "2026-12-18T06:00:02",
+     "lecturas": 88
     },
     "VIIRS750": {
      "ultima_lectura_utc": "2026-12-18T05:18:01",
@@ -197,9 +197,9 @@
    "archivo_csv": "datos/Planchon_Peteroa.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357040",
    "limite_km": 3.0,
-   "lecturas_totales": 2062,
+   "lecturas_totales": 2063,
    "lecturas_firms": 20,
-   "lecturas_ventana": 35,
+   "lecturas_ventana": 36,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 0,
    "ultima_anomalia": null,
@@ -210,8 +210,8 @@
    "firms_maximo_mw": null,
    "sensores": {
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-17T19:36:01",
-     "lecturas": 1737
+     "ultima_lectura_utc": "2026-12-18T06:00:02",
+     "lecturas": 1738
     },
     "MODIS": {
      "ultima_lectura_utc": "2026-12-18T08:45:00",
@@ -290,9 +290,9 @@
    "archivo_csv": "datos/Copahue.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357090",
    "limite_km": 4.0,
-   "lecturas_totales": 4460,
+   "lecturas_totales": 4461,
    "lecturas_firms": 10,
-   "lecturas_ventana": 36,
+   "lecturas_ventana": 37,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 0,
    "ultima_anomalia": null,
@@ -307,8 +307,8 @@
      "lecturas": 723
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-17T19:36:01",
-     "lecturas": 3463
+     "ultima_lectura_utc": "2026-12-18T06:00:02",
+     "lecturas": 3464
     },
     "VIIRS750": {
      "ultima_lectura_utc": "2026-12-18T05:18:01",
