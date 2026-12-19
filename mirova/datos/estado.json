@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-19T01:15:46",
+ "generado_utc": "2026-12-19T06:56:55",
  "dias_ventana": 30,
  "volcanes": {
   "Isluga": {
@@ -450,9 +450,9 @@
    "archivo_csv": "datos/Chaiten.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=358041",
    "limite_km": 5.0,
-   "lecturas_totales": 6097,
+   "lecturas_totales": 6098,
    "lecturas_firms": 0,
-   "lecturas_ventana": 40,
+   "lecturas_ventana": 41,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 0,
    "ultima_anomalia": null,
@@ -467,8 +467,8 @@
      "lecturas": 2638
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-18T19:18:01",
-     "lecturas": 3055
+     "ultima_lectura_utc": "2026-12-18T20:00:02",
+     "lecturas": 3056
     },
     "VIIRS750": {
      "ultima_lectura_utc": "2026-12-18T20:00:02",
