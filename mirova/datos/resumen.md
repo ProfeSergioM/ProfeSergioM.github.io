@@ -1,4 +1,4 @@
-# Resumen MIROVA (2026-12-19 17:54 UTC)
+# Resumen MIROVA (2026-12-19 21:12 UTC)
 
 Ventana de análisis: últimos 30 días. VRP en MW. Fuente: MIROVA, Universidad de Turín.
 
@@ -43,7 +43,7 @@ Ventana de análisis: últimos 30 días. VRP en MW. Fuente: MIROVA, Universidad 
 - Máximo de la ventana: 35.8 MW el 2026-12-19T06:42:01 UTC, intensidad moderada.
 - Detecciones fuera del radio (probables fuentes no volcánicas): 1.
 - Tendencia (mediana segunda mitad vs. primera mitad): anomalías recientes sin antecedente en la ventana.
-- FIRMS (FRP, independiente de MIROVA): 30 pasadas con píxeles activos dentro del radio; última 2026-12-19T06:41:00 UTC, 25.92 MW; máximo 57.66 MW.
+- FIRMS (FRP, independiente de MIROVA): 31 pasadas con píxeles activos dentro del radio; última 2026-12-19T18:06:00 UTC, 27.17 MW; máximo 57.66 MW.
 - Página MIROVA: https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357070
 
 ## Copahue (ID 357090)
