@@ -1,21 +1,21 @@
 {
  "Villarrica_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Villarrica/Villarrica_COMB_VRP.png",
-  "last_modified": "Sat, 19 Dec 2026 23:18:10 GMT",
-  "bytes": 105133,
-  "capturado_utc": "2026-12-20T00:00:04"
+  "last_modified": "Sun, 20 Dec 2026 01:10:44 GMT",
+  "bytes": 105226,
+  "capturado_utc": "2026-12-20T04:49:42"
  },
  "Villarrica_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Villarrica/Villarrica_COMB_logVRP.png",
-  "last_modified": "Sat, 19 Dec 2026 23:18:13 GMT",
-  "bytes": 137010,
-  "capturado_utc": "2026-12-20T00:00:05"
+  "last_modified": "Sun, 20 Dec 2026 01:10:48 GMT",
+  "bytes": 136755,
+  "capturado_utc": "2026-12-20T04:49:43"
  },
  "Villarrica_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Villarrica/Villarrica_COMB_Dist.png",
-  "last_modified": "Sat, 19 Dec 2026 23:18:22 GMT",
-  "bytes": 105304,
-  "capturado_utc": "2026-12-20T00:00:06"
+  "last_modified": "Sun, 20 Dec 2026 01:10:57 GMT",
+  "bytes": 105415,
+  "capturado_utc": "2026-12-20T04:49:44"
  },
  "Villarrica_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Villarrica/Villarrica_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Villarrica_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Villarrica/Villarrica_VIIRS750_Latest10NTI.png",
-  "last_modified": "Sat, 19 Dec 2026 23:17:58 GMT",
-  "bytes": 243670,
-  "capturado_utc": "2026-12-20T00:00:08"
+  "last_modified": "Sun, 20 Dec 2026 00:08:39 GMT",
+  "bytes": 243647,
+  "capturado_utc": "2026-12-20T04:49:45"
  },
  "Villarrica_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Villarrica/Villarrica_VIIRS375_Latest10NTI.png",
-  "last_modified": "Sat, 19 Dec 2026 22:31:22 GMT",
-  "bytes": 402217,
-  "capturado_utc": "2026-12-20T00:00:09"
+  "last_modified": "Sun, 20 Dec 2026 01:10:34 GMT",
+  "bytes": 410786,
+  "capturado_utc": "2026-12-20T04:49:47"
  }
 }
