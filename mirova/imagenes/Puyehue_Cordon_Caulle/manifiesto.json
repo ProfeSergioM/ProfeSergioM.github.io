@@ -1,21 +1,21 @@
 {
  "Puyehue_Cordon_Caulle_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_COMB_VRP.png",
-  "last_modified": "Tue, 22 Dec 2026 01:19:22 GMT",
-  "bytes": 127497,
-  "capturado_utc": "2026-12-22T02:05:42"
+  "last_modified": "Tue, 22 Dec 2026 08:24:31 GMT",
+  "bytes": 127567,
+  "capturado_utc": "2026-12-22T08:48:22"
  },
  "Puyehue_Cordon_Caulle_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_COMB_logVRP.png",
-  "last_modified": "Tue, 22 Dec 2026 01:19:27 GMT",
-  "bytes": 155815,
-  "capturado_utc": "2026-12-22T02:05:43"
+  "last_modified": "Tue, 22 Dec 2026 08:24:36 GMT",
+  "bytes": 155615,
+  "capturado_utc": "2026-12-22T08:48:23"
  },
  "Puyehue_Cordon_Caulle_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_COMB_Dist.png",
-  "last_modified": "Tue, 22 Dec 2026 01:19:37 GMT",
-  "bytes": 115231,
-  "capturado_utc": "2026-12-22T02:05:44"
+  "last_modified": "Tue, 22 Dec 2026 08:24:46 GMT",
+  "bytes": 115341,
+  "capturado_utc": "2026-12-22T08:48:24"
  },
  "Puyehue_Cordon_Caulle_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Puyehue_Cordon_Caulle_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_VIIRS750_Latest10NTI.png",
-  "last_modified": "Tue, 22 Dec 2026 00:09:41 GMT",
-  "bytes": 236469,
-  "capturado_utc": "2026-12-22T02:05:47"
+  "last_modified": "Tue, 22 Dec 2026 07:11:22 GMT",
+  "bytes": 236260,
+  "capturado_utc": "2026-12-22T08:48:26"
  },
  "Puyehue_Cordon_Caulle_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_VIIRS375_Latest10NTI.png",
-  "last_modified": "Tue, 22 Dec 2026 01:19:12 GMT",
-  "bytes": 380817,
-  "capturado_utc": "2026-12-22T02:05:49"
+  "last_modified": "Tue, 22 Dec 2026 08:24:21 GMT",
+  "bytes": 382691,
+  "capturado_utc": "2026-12-22T08:48:27"
  }
 }
