@@ -1,21 +1,21 @@
 {
  "Copahue_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_VRP.png",
-  "last_modified": "Tue, 22 Dec 2026 10:32:51 GMT",
-  "bytes": 113350,
-  "capturado_utc": "2026-12-22T16:40:48"
+  "last_modified": "Tue, 22 Dec 2026 21:43:19 GMT",
+  "bytes": 113240,
+  "capturado_utc": "2026-12-22T21:54:11"
  },
  "Copahue_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_logVRP.png",
-  "last_modified": "Tue, 22 Dec 2026 10:32:57 GMT",
-  "bytes": 141792,
-  "capturado_utc": "2026-12-22T16:40:50"
+  "last_modified": "Tue, 22 Dec 2026 21:43:23 GMT",
+  "bytes": 141164,
+  "capturado_utc": "2026-12-22T21:54:12"
  },
  "Copahue_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_Dist.png",
-  "last_modified": "Tue, 22 Dec 2026 10:33:07 GMT",
-  "bytes": 112300,
-  "capturado_utc": "2026-12-22T16:40:51"
+  "last_modified": "Tue, 22 Dec 2026 21:43:31 GMT",
+  "bytes": 112250,
+  "capturado_utc": "2026-12-22T21:54:13"
  },
  "Copahue_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Copahue/Copahue_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Copahue_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Copahue/Copahue_VIIRS750_Latest10NTI.png",
-  "last_modified": "Tue, 22 Dec 2026 09:26:22 GMT",
+  "last_modified": "Tue, 22 Dec 2026 21:43:10 GMT",
   "bytes": 231111,
-  "capturado_utc": "2026-12-22T16:40:54"
+  "capturado_utc": "2026-12-22T21:54:15"
  },
  "Copahue_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Copahue/Copahue_VIIRS375_Latest10NTI.png",
-  "last_modified": "Tue, 22 Dec 2026 10:32:41 GMT",
-  "bytes": 380975,
-  "capturado_utc": "2026-12-22T16:40:56"
+  "last_modified": "Tue, 22 Dec 2026 21:17:11 GMT",
+  "bytes": 385601,
+  "capturado_utc": "2026-12-22T21:54:16"
  }
 }
