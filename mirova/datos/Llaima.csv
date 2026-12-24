@@ -1086,3 +1086,5 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-24T06:48:01,357110,Llaima,VIIRS375,0,0.00,1,sin anomalia,2026-12-24T16:24:13,latest.php,
 2026-12-24T06:48:01,357110,Llaima,VIIRS750,0,0.00,1,sin anomalia,2026-12-24T16:24:13,latest.php,
 2026-12-24T07:40:00,357110,Llaima,MODIS,0,0.00,1,sin anomalia,2026-12-24T16:24:13,latest.php,
+2026-12-24T18:06:02,357110,Llaima,VIIRS375,0,0.00,1,sin anomalia,2026-12-24T21:28:42,latest.php,
+2026-12-24T18:06:02,357110,Llaima,VIIRS750,0,0.00,1,sin anomalia,2026-12-24T21:28:42,latest.php,
