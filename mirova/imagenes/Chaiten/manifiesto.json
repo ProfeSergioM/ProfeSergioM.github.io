@@ -1,21 +1,21 @@
 {
  "Chaiten_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_VRP.png",
-  "last_modified": "Fri, 25 Dec 2026 10:22:00 GMT",
-  "bytes": 104509,
-  "capturado_utc": "2026-12-25T16:30:48"
+  "last_modified": "Fri, 25 Dec 2026 21:24:48 GMT",
+  "bytes": 104482,
+  "capturado_utc": "2026-12-25T21:34:53"
  },
  "Chaiten_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_logVRP.png",
-  "last_modified": "Fri, 25 Dec 2026 10:22:03 GMT",
-  "bytes": 139224,
-  "capturado_utc": "2026-12-25T16:30:49"
+  "last_modified": "Fri, 25 Dec 2026 21:24:49 GMT",
+  "bytes": 139599,
+  "capturado_utc": "2026-12-25T21:34:54"
  },
  "Chaiten_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_Dist.png",
-  "last_modified": "Fri, 25 Dec 2026 10:22:09 GMT",
-  "bytes": 105906,
-  "capturado_utc": "2026-12-25T16:30:50"
+  "last_modified": "Fri, 25 Dec 2026 21:24:57 GMT",
+  "bytes": 105747,
+  "capturado_utc": "2026-12-25T21:34:55"
  },
  "Chaiten_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Chaiten/Chaiten_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Chaiten_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Chaiten/Chaiten_VIIRS750_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 08:49:23 GMT",
-  "bytes": 200913,
-  "capturado_utc": "2026-12-25T16:30:53"
+  "last_modified": "Fri, 25 Dec 2026 21:24:41 GMT",
+  "bytes": 213379,
+  "capturado_utc": "2026-12-25T21:34:57"
  },
  "Chaiten_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Chaiten/Chaiten_VIIRS375_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 08:30:38 GMT",
-  "bytes": 319701,
-  "capturado_utc": "2026-12-25T08:56:08"
+  "last_modified": "Fri, 25 Dec 2026 21:33:07 GMT",
+  "bytes": 341077,
+  "capturado_utc": "2026-12-25T21:34:58"
  }
 }
