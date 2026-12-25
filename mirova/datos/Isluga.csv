@@ -5083,4 +5083,6 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-24T19:12:01,355030,Isluga,VIIRS750,0,0.00,1,sin anomalia,2026-12-25T01:44:42,latest.php,
 2026-12-24T21:20:00,355030,Isluga,MODIS,0,0.00,1,sin anomalia,2026-12-25T01:44:42,latest.php,
 2026-12-25T05:24:02,355030,Isluga,VIIRS375,1.22,22.13,0,fuera de radio,2026-12-25T08:54:58,latest.php,
+2026-12-25T06:24:01,355030,Isluga,VIIRS375,0,0.00,1,sin anomalia,2026-12-25T16:29:32,latest.php,
 2026-12-25T06:24:01,355030,Isluga,VIIRS750,0,0.00,1,sin anomalia,2026-12-25T08:54:58,latest.php,
+2026-12-25T08:10:00,355030,Isluga,MODIS,0,0.00,1,sin anomalia,2026-12-25T16:29:32,latest.php,

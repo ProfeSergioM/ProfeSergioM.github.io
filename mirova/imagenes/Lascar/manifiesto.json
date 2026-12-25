@@ -1,27 +1,27 @@
 {
  "Lascar_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lascar/Lascar_COMB_VRP.png",
-  "last_modified": "Fri, 25 Dec 2026 08:43:24 GMT",
-  "bytes": 127327,
-  "capturado_utc": "2026-12-25T08:55:07"
+  "last_modified": "Fri, 25 Dec 2026 10:16:04 GMT",
+  "bytes": 128887,
+  "capturado_utc": "2026-12-25T16:29:42"
  },
  "Lascar_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lascar/Lascar_COMB_logVRP.png",
-  "last_modified": "Fri, 25 Dec 2026 08:43:25 GMT",
-  "bytes": 156249,
-  "capturado_utc": "2026-12-25T08:55:08"
+  "last_modified": "Fri, 25 Dec 2026 10:16:06 GMT",
+  "bytes": 157736,
+  "capturado_utc": "2026-12-25T16:29:44"
  },
  "Lascar_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lascar/Lascar_COMB_Dist.png",
-  "last_modified": "Fri, 25 Dec 2026 08:43:31 GMT",
-  "bytes": 118892,
-  "capturado_utc": "2026-12-25T08:55:09"
+  "last_modified": "Fri, 25 Dec 2026 10:16:12 GMT",
+  "bytes": 120121,
+  "capturado_utc": "2026-12-25T16:29:45"
  },
  "Lascar_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Lascar/Lascar_MODIS_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 00:29:34 GMT",
-  "bytes": 91926,
-  "capturado_utc": "2026-12-25T01:44:55"
+  "last_modified": "Fri, 25 Dec 2026 10:15:56 GMT",
+  "bytes": 96893,
+  "capturado_utc": "2026-12-25T16:29:46"
  },
  "Lascar_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Lascar/Lascar_VIIRS750_Latest10NTI.png",
@@ -31,8 +31,8 @@
  },
  "Lascar_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Lascar/Lascar_VIIRS375_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 07:30:51 GMT",
-  "bytes": 350307,
-  "capturado_utc": "2026-12-25T08:55:12"
+  "last_modified": "Fri, 25 Dec 2026 08:48:48 GMT",
+  "bytes": 349879,
+  "capturado_utc": "2026-12-25T16:29:49"
  }
 }

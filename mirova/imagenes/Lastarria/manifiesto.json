@@ -1,27 +1,27 @@
 {
  "Lastarria_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lastarria/Lastarria_COMB_VRP.png",
-  "last_modified": "Fri, 25 Dec 2026 08:44:00 GMT",
-  "bytes": 145577,
-  "capturado_utc": "2026-12-25T08:55:13"
+  "last_modified": "Fri, 25 Dec 2026 10:16:47 GMT",
+  "bytes": 145459,
+  "capturado_utc": "2026-12-25T16:29:50"
  },
  "Lastarria_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lastarria/Lastarria_COMB_logVRP.png",
-  "last_modified": "Fri, 25 Dec 2026 08:44:02 GMT",
-  "bytes": 163045,
-  "capturado_utc": "2026-12-25T08:55:14"
+  "last_modified": "Fri, 25 Dec 2026 10:16:49 GMT",
+  "bytes": 163611,
+  "capturado_utc": "2026-12-25T16:29:51"
  },
  "Lastarria_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lastarria/Lastarria_COMB_Dist.png",
-  "last_modified": "Fri, 25 Dec 2026 08:44:08 GMT",
-  "bytes": 129054,
-  "capturado_utc": "2026-12-25T08:55:15"
+  "last_modified": "Fri, 25 Dec 2026 10:16:56 GMT",
+  "bytes": 130345,
+  "capturado_utc": "2026-12-25T16:29:53"
  },
  "Lastarria_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Lastarria/Lastarria_MODIS_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 00:30:20 GMT",
-  "bytes": 99578,
-  "capturado_utc": "2026-12-25T01:45:02"
+  "last_modified": "Fri, 25 Dec 2026 10:16:40 GMT",
+  "bytes": 99354,
+  "capturado_utc": "2026-12-25T16:29:54"
  },
  "Lastarria_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Lastarria/Lastarria_VIIRS750_Latest10NTI.png",
@@ -31,8 +31,8 @@
  },
  "Lastarria_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Lastarria/Lastarria_VIIRS375_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 07:31:28 GMT",
-  "bytes": 391935,
-  "capturado_utc": "2026-12-25T08:55:18"
+  "last_modified": "Fri, 25 Dec 2026 08:49:34 GMT",
+  "bytes": 392537,
+  "capturado_utc": "2026-12-25T16:29:56"
  }
 }
