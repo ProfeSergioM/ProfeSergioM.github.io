@@ -1,38 +1,38 @@
 {
  "Puyehue_Cordon_Caulle_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_COMB_VRP.png",
-  "last_modified": "Sat, 26 Dec 2026 07:50:17 GMT",
-  "bytes": 127483,
-  "capturado_utc": "2026-12-26T08:34:07"
+  "last_modified": "Sat, 26 Dec 2026 10:54:19 GMT",
+  "bytes": 127529,
+  "capturado_utc": "2026-12-26T15:16:37"
  },
  "Puyehue_Cordon_Caulle_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_COMB_logVRP.png",
-  "last_modified": "Sat, 26 Dec 2026 07:50:19 GMT",
-  "bytes": 156167,
-  "capturado_utc": "2026-12-26T08:34:09"
+  "last_modified": "Sat, 26 Dec 2026 10:54:20 GMT",
+  "bytes": 156245,
+  "capturado_utc": "2026-12-26T15:16:39"
  },
  "Puyehue_Cordon_Caulle_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_COMB_Dist.png",
-  "last_modified": "Sat, 26 Dec 2026 07:50:24 GMT",
-  "bytes": 115811,
-  "capturado_utc": "2026-12-26T08:34:10"
+  "last_modified": "Sat, 26 Dec 2026 10:54:25 GMT",
+  "bytes": 116299,
+  "capturado_utc": "2026-12-26T15:16:40"
  },
  "Puyehue_Cordon_Caulle_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_MODIS_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 23:49:05 GMT",
-  "bytes": 102242,
-  "capturado_utc": "2026-12-26T01:44:50"
+  "last_modified": "Sat, 26 Dec 2026 10:54:13 GMT",
+  "bytes": 99932,
+  "capturado_utc": "2026-12-26T15:16:41"
  },
  "Puyehue_Cordon_Caulle_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_VIIRS750_Latest10NTI.png",
-  "last_modified": "Sat, 26 Dec 2026 07:48:30 GMT",
-  "bytes": 235856,
-  "capturado_utc": "2026-12-26T08:34:12"
+  "last_modified": "Sat, 26 Dec 2026 09:51:33 GMT",
+  "bytes": 216839,
+  "capturado_utc": "2026-12-26T15:16:43"
  },
  "Puyehue_Cordon_Caulle_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/PuyehueCordonCaulle/PuyehueCordonCaulle_VIIRS375_Latest10NTI.png",
-  "last_modified": "Sat, 26 Dec 2026 07:50:10 GMT",
-  "bytes": 358556,
-  "capturado_utc": "2026-12-26T08:34:13"
+  "last_modified": "Sat, 26 Dec 2026 09:53:00 GMT",
+  "bytes": 325723,
+  "capturado_utc": "2026-12-26T15:16:44"
  }
 }
