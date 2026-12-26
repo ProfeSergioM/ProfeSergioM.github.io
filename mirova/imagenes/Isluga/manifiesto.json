@@ -1,21 +1,21 @@
 {
  "Isluga_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Isluga/Isluga_COMB_VRP.png",
-  "last_modified": "Fri, 25 Dec 2026 23:37:33 GMT",
-  "bytes": 139000,
-  "capturado_utc": "2026-12-26T01:43:52"
+  "last_modified": "Sat, 26 Dec 2026 07:44:17 GMT",
+  "bytes": 139955,
+  "capturado_utc": "2026-12-26T08:33:04"
  },
  "Isluga_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Isluga/Isluga_COMB_logVRP.png",
-  "last_modified": "Fri, 25 Dec 2026 23:37:35 GMT",
-  "bytes": 162623,
-  "capturado_utc": "2026-12-26T01:43:53"
+  "last_modified": "Sat, 26 Dec 2026 07:44:19 GMT",
+  "bytes": 163562,
+  "capturado_utc": "2026-12-26T08:33:05"
  },
  "Isluga_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Isluga/Isluga_COMB_Dist.png",
-  "last_modified": "Fri, 25 Dec 2026 23:37:40 GMT",
-  "bytes": 126733,
-  "capturado_utc": "2026-12-26T01:43:54"
+  "last_modified": "Sat, 26 Dec 2026 07:44:25 GMT",
+  "bytes": 127396,
+  "capturado_utc": "2026-12-26T08:33:06"
  },
  "Isluga_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Isluga/Isluga_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Isluga_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Isluga/Isluga_VIIRS750_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 21:28:10 GMT",
-  "bytes": 230038,
-  "capturado_utc": "2026-12-25T21:33:47"
+  "last_modified": "Sat, 26 Dec 2026 07:42:36 GMT",
+  "bytes": 232149,
+  "capturado_utc": "2026-12-26T08:33:08"
  },
  "Isluga_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Isluga/Isluga_VIIRS375_Latest10NTI.png",
-  "last_modified": "Fri, 25 Dec 2026 21:37:22 GMT",
-  "bytes": 393585,
-  "capturado_utc": "2026-12-26T01:43:57"
+  "last_modified": "Sat, 26 Dec 2026 07:44:10 GMT",
+  "bytes": 398887,
+  "capturado_utc": "2026-12-26T08:33:10"
  }
 }
