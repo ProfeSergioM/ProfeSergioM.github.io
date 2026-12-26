@@ -1,21 +1,21 @@
 {
  "Copahue_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_VRP.png",
-  "last_modified": "Sat, 26 Dec 2026 10:52:46 GMT",
-  "bytes": 113353,
-  "capturado_utc": "2026-12-26T15:16:12"
+  "last_modified": "Sat, 26 Dec 2026 21:43:58 GMT",
+  "bytes": 112971,
+  "capturado_utc": "2026-12-26T23:38:00"
  },
  "Copahue_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_logVRP.png",
-  "last_modified": "Sat, 26 Dec 2026 10:52:47 GMT",
-  "bytes": 141486,
-  "capturado_utc": "2026-12-26T15:16:14"
+  "last_modified": "Sat, 26 Dec 2026 21:44:00 GMT",
+  "bytes": 140860,
+  "capturado_utc": "2026-12-26T23:38:01"
  },
  "Copahue_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_Dist.png",
-  "last_modified": "Sat, 26 Dec 2026 10:52:52 GMT",
-  "bytes": 112482,
-  "capturado_utc": "2026-12-26T15:16:15"
+  "last_modified": "Sat, 26 Dec 2026 21:44:05 GMT",
+  "bytes": 112270,
+  "capturado_utc": "2026-12-26T23:38:02"
  },
  "Copahue_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Copahue/Copahue_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Copahue_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Copahue/Copahue_VIIRS750_Latest10NTI.png",
-  "last_modified": "Sat, 26 Dec 2026 09:18:30 GMT",
-  "bytes": 262396,
-  "capturado_utc": "2026-12-26T15:16:18"
+  "last_modified": "Sat, 26 Dec 2026 21:43:52 GMT",
+  "bytes": 251718,
+  "capturado_utc": "2026-12-26T23:38:05"
  },
  "Copahue_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Copahue/Copahue_VIIRS375_Latest10NTI.png",
-  "last_modified": "Sat, 26 Dec 2026 09:20:03 GMT",
-  "bytes": 433856,
-  "capturado_utc": "2026-12-26T15:16:19"
+  "last_modified": "Sat, 26 Dec 2026 21:41:32 GMT",
+  "bytes": 421018,
+  "capturado_utc": "2026-12-26T23:38:07"
  }
 }

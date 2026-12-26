@@ -1,21 +1,21 @@
 {
  "Chaiten_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_VRP.png",
-  "last_modified": "Sat, 26 Dec 2026 10:54:50 GMT",
-  "bytes": 104526,
-  "capturado_utc": "2026-12-26T15:16:46"
+  "last_modified": "Sat, 26 Dec 2026 22:46:47 GMT",
+  "bytes": 104110,
+  "capturado_utc": "2026-12-26T23:38:31"
  },
  "Chaiten_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_logVRP.png",
-  "last_modified": "Sat, 26 Dec 2026 10:54:51 GMT",
-  "bytes": 139387,
-  "capturado_utc": "2026-12-26T15:16:47"
+  "last_modified": "Sat, 26 Dec 2026 22:46:49 GMT",
+  "bytes": 138743,
+  "capturado_utc": "2026-12-26T23:38:33"
  },
  "Chaiten_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_Dist.png",
-  "last_modified": "Sat, 26 Dec 2026 10:54:56 GMT",
-  "bytes": 105939,
-  "capturado_utc": "2026-12-26T15:16:48"
+  "last_modified": "Sat, 26 Dec 2026 22:46:55 GMT",
+  "bytes": 105476,
+  "capturado_utc": "2026-12-26T23:38:34"
  },
  "Chaiten_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Chaiten/Chaiten_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Chaiten_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Chaiten/Chaiten_VIIRS750_Latest10NTI.png",
-  "last_modified": "Sat, 26 Dec 2026 09:52:19 GMT",
-  "bytes": 216106,
-  "capturado_utc": "2026-12-26T15:16:51"
+  "last_modified": "Sat, 26 Dec 2026 22:42:18 GMT",
+  "bytes": 211850,
+  "capturado_utc": "2026-12-26T23:38:36"
  },
  "Chaiten_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Chaiten/Chaiten_VIIRS375_Latest10NTI.png",
-  "last_modified": "Sat, 26 Dec 2026 09:53:43 GMT",
-  "bytes": 360919,
-  "capturado_utc": "2026-12-26T15:16:53"
+  "last_modified": "Sat, 26 Dec 2026 22:46:40 GMT",
+  "bytes": 349233,
+  "capturado_utc": "2026-12-26T23:38:38"
  }
 }
