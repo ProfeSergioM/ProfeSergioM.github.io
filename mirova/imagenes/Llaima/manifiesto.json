@@ -1,21 +1,21 @@
 {
  "Llaima_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Llaima/Llaima_COMB_VRP.png",
-  "last_modified": "Sun, 27 Dec 2026 09:54:29 GMT",
-  "bytes": 104102,
-  "capturado_utc": "2026-12-27T10:07:01"
+  "last_modified": "Sun, 27 Dec 2026 21:02:02 GMT",
+  "bytes": 104008,
+  "capturado_utc": "2026-12-27T21:25:52"
  },
  "Llaima_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Llaima/Llaima_COMB_logVRP.png",
-  "last_modified": "Sun, 27 Dec 2026 09:54:31 GMT",
-  "bytes": 133989,
-  "capturado_utc": "2026-12-27T10:07:03"
+  "last_modified": "Sun, 27 Dec 2026 21:02:05 GMT",
+  "bytes": 134089,
+  "capturado_utc": "2026-12-27T21:25:53"
  },
  "Llaima_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Llaima/Llaima_COMB_Dist.png",
-  "last_modified": "Sun, 27 Dec 2026 09:54:36 GMT",
-  "bytes": 106607,
-  "capturado_utc": "2026-12-27T10:07:04"
+  "last_modified": "Sun, 27 Dec 2026 21:02:10 GMT",
+  "bytes": 106441,
+  "capturado_utc": "2026-12-27T21:25:55"
  },
  "Llaima_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Llaima/Llaima_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Llaima_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Llaima/Llaima_VIIRS750_Latest10NTI.png",
-  "last_modified": "Sun, 27 Dec 2026 08:48:28 GMT",
+  "last_modified": "Sun, 27 Dec 2026 21:00:13 GMT",
   "bytes": 226921,
-  "capturado_utc": "2026-12-27T10:07:06"
+  "capturado_utc": "2026-12-27T21:25:57"
  },
  "Llaima_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Llaima/Llaima_VIIRS375_Latest10NTI.png",
-  "last_modified": "Sun, 27 Dec 2026 08:42:25 GMT",
+  "last_modified": "Sun, 27 Dec 2026 21:01:55 GMT",
   "bytes": 390268,
-  "capturado_utc": "2026-12-27T10:07:08"
+  "capturado_utc": "2026-12-27T21:25:58"
  }
 }
