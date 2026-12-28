@@ -1,38 +1,38 @@
 {
  "Planchon_Peteroa_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PlanchonPeteroa/PlanchonPeteroa_COMB_VRP.png",
-  "last_modified": "Mon, 28 Dec 2026 08:39:06 GMT",
-  "bytes": 128055,
-  "capturado_utc": "2026-12-28T09:42:32"
+  "last_modified": "Mon, 28 Dec 2026 20:27:44 GMT",
+  "bytes": 127159,
+  "capturado_utc": "2026-12-28T20:46:42"
  },
  "Planchon_Peteroa_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PlanchonPeteroa/PlanchonPeteroa_COMB_logVRP.png",
-  "last_modified": "Mon, 28 Dec 2026 08:39:07 GMT",
-  "bytes": 164655,
-  "capturado_utc": "2026-12-28T09:42:34"
+  "last_modified": "Mon, 28 Dec 2026 20:27:46 GMT",
+  "bytes": 163928,
+  "capturado_utc": "2026-12-28T20:46:43"
  },
  "Planchon_Peteroa_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/PlanchonPeteroa/PlanchonPeteroa_COMB_Dist.png",
-  "last_modified": "Mon, 28 Dec 2026 08:39:13 GMT",
-  "bytes": 126227,
-  "capturado_utc": "2026-12-28T09:42:35"
+  "last_modified": "Mon, 28 Dec 2026 20:27:52 GMT",
+  "bytes": 125678,
+  "capturado_utc": "2026-12-28T20:46:44"
  },
  "Planchon_Peteroa_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/PlanchonPeteroa/PlanchonPeteroa_MODIS_Latest10NTI.png",
-  "last_modified": "Mon, 28 Dec 2026 00:34:34 GMT",
-  "bytes": 100760,
-  "capturado_utc": "2026-12-28T01:40:04"
+  "last_modified": "Mon, 28 Dec 2026 10:34:05 GMT",
+  "bytes": 100499,
+  "capturado_utc": "2026-12-28T20:46:45"
  },
  "Planchon_Peteroa_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/PlanchonPeteroa/PlanchonPeteroa_VIIRS750_Latest10NTI.png",
-  "last_modified": "Mon, 28 Dec 2026 08:39:00 GMT",
+  "last_modified": "Mon, 28 Dec 2026 20:27:39 GMT",
   "bytes": 254430,
-  "capturado_utc": "2026-12-28T09:42:36"
+  "capturado_utc": "2026-12-28T20:46:47"
  },
  "Planchon_Peteroa_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/PlanchonPeteroa/PlanchonPeteroa_VIIRS375_Latest10NTI.png",
-  "last_modified": "Mon, 28 Dec 2026 08:32:24 GMT",
+  "last_modified": "Mon, 28 Dec 2026 20:25:20 GMT",
   "bytes": 432986,
-  "capturado_utc": "2026-12-28T09:42:38"
+  "capturado_utc": "2026-12-28T20:46:48"
  }
 }
