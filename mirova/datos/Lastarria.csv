@@ -5709,3 +5709,5 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-27T18:12:01,355120,Lastarria,VIIRS750,0,0.00,1,sin anomalia,2026-12-27T21:24:53,latest.php,
 2026-12-27T18:54:02,355120,Lastarria,VIIRS375,0,0.00,1,sin anomalia,2026-12-28T01:39:27,latest.php,
 2026-12-27T18:54:02,355120,Lastarria,VIIRS750,0,0.00,1,sin anomalia,2026-12-28T01:39:27,latest.php,
+2026-12-28T06:12:02,355120,Lastarria,VIIRS375,0.07,1.35,1,muy baja,2026-12-28T09:42:05,latest.php,
+2026-12-28T06:12:02,355120,Lastarria,VIIRS750,0,0.00,1,sin anomalia,2026-12-28T09:42:05,latest.php,
