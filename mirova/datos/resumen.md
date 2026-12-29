@@ -1,4 +1,4 @@
-# Resumen MIROVA (2026-12-29 12:24 UTC)
+# Resumen MIROVA (2026-12-29 20:27 UTC)
 
 Ventana de análisis: últimos 30 días. VRP en MW. Fuente: MIROVA, Universidad de Turín.
 
