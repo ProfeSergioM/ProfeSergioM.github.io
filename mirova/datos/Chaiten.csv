@@ -6177,3 +6177,6 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-28T05:30:01,358041,Chaiten,VIIRS750,0,0.00,1,sin anomalia,2026-12-28T09:42:05,latest.php,
 2026-12-28T08:30:00,358041,Chaiten,MODIS,0,0.00,1,sin anomalia,2026-12-28T20:46:11,latest.php,
 2026-12-28T17:48:01,358041,Chaiten,VIIRS375,0,0.00,1,sin anomalia,2026-12-28T20:46:11,latest.php,
+2026-12-28T19:30:01,358041,Chaiten,VIIRS375,0,0.00,1,sin anomalia,2026-12-29T03:38:12,latest.php,
+2026-12-28T19:30:01,358041,Chaiten,VIIRS750,0,0.00,1,sin anomalia,2026-12-29T03:38:12,latest.php,
+2026-12-28T22:05:00,358041,Chaiten,MODIS,0,0.00,1,sin anomalia,2026-12-29T03:38:12,latest.php,
