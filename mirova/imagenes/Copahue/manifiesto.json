@@ -1,21 +1,21 @@
 {
  "Copahue_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_VRP.png",
-  "last_modified": "Tue, 29 Dec 2026 09:18:58 GMT",
-  "bytes": 113251,
-  "capturado_utc": "2026-12-29T12:23:06"
+  "last_modified": "Tue, 29 Dec 2026 22:17:53 GMT",
+  "bytes": 112782,
+  "capturado_utc": "2026-12-30T01:34:15"
  },
  "Copahue_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_logVRP.png",
-  "last_modified": "Tue, 29 Dec 2026 09:19:00 GMT",
-  "bytes": 141057,
-  "capturado_utc": "2026-12-29T12:23:08"
+  "last_modified": "Tue, 29 Dec 2026 22:17:55 GMT",
+  "bytes": 140534,
+  "capturado_utc": "2026-12-30T01:34:16"
  },
  "Copahue_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Copahue/Copahue_COMB_Dist.png",
-  "last_modified": "Tue, 29 Dec 2026 09:19:05 GMT",
-  "bytes": 112801,
-  "capturado_utc": "2026-12-29T12:23:09"
+  "last_modified": "Tue, 29 Dec 2026 22:18:01 GMT",
+  "bytes": 112354,
+  "capturado_utc": "2026-12-30T01:34:17"
  },
  "Copahue_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Copahue/Copahue_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Copahue_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Copahue/Copahue_VIIRS750_Latest10NTI.png",
-  "last_modified": "Tue, 29 Dec 2026 09:18:53 GMT",
-  "bytes": 238145,
-  "capturado_utc": "2026-12-29T12:23:12"
+  "last_modified": "Tue, 29 Dec 2026 22:14:44 GMT",
+  "bytes": 233700,
+  "capturado_utc": "2026-12-30T01:34:19"
  },
  "Copahue_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Copahue/Copahue_VIIRS375_Latest10NTI.png",
-  "last_modified": "Tue, 29 Dec 2026 09:02:34 GMT",
-  "bytes": 381442,
-  "capturado_utc": "2026-12-29T12:23:13"
+  "last_modified": "Tue, 29 Dec 2026 22:17:45 GMT",
+  "bytes": 369782,
+  "capturado_utc": "2026-12-30T01:34:20"
  }
 }

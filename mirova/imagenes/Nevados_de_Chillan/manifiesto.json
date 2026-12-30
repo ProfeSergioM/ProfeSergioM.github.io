@@ -1,21 +1,21 @@
 {
  "Nevados_de_Chillan_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/ChillanNevadosde/ChillanNevadosde_COMB_VRP.png",
-  "last_modified": "Tue, 29 Dec 2026 09:18:21 GMT",
-  "bytes": 125600,
-  "capturado_utc": "2026-12-29T12:22:58"
+  "last_modified": "Tue, 29 Dec 2026 22:17:04 GMT",
+  "bytes": 125000,
+  "capturado_utc": "2026-12-30T01:34:09"
  },
  "Nevados_de_Chillan_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/ChillanNevadosde/ChillanNevadosde_COMB_logVRP.png",
-  "last_modified": "Tue, 29 Dec 2026 09:18:23 GMT",
-  "bytes": 161671,
-  "capturado_utc": "2026-12-29T12:22:59"
+  "last_modified": "Tue, 29 Dec 2026 22:17:08 GMT",
+  "bytes": 161633,
+  "capturado_utc": "2026-12-30T01:34:10"
  },
  "Nevados_de_Chillan_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/ChillanNevadosde/ChillanNevadosde_COMB_Dist.png",
-  "last_modified": "Tue, 29 Dec 2026 09:18:28 GMT",
-  "bytes": 122799,
-  "capturado_utc": "2026-12-29T12:23:01"
+  "last_modified": "Tue, 29 Dec 2026 22:17:14 GMT",
+  "bytes": 122529,
+  "capturado_utc": "2026-12-30T01:34:11"
  },
  "Nevados_de_Chillan_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/ChillanNevadosde/ChillanNevadosde_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Nevados_de_Chillan_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/ChillanNevadosde/ChillanNevadosde_VIIRS750_Latest10NTI.png",
-  "last_modified": "Tue, 29 Dec 2026 09:18:15 GMT",
-  "bytes": 232780,
-  "capturado_utc": "2026-12-29T12:23:04"
+  "last_modified": "Tue, 29 Dec 2026 22:14:07 GMT",
+  "bytes": 245341,
+  "capturado_utc": "2026-12-30T01:34:13"
  },
  "Nevados_de_Chillan_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/ChillanNevadosde/ChillanNevadosde_VIIRS375_Latest10NTI.png",
-  "last_modified": "Tue, 29 Dec 2026 09:02:00 GMT",
-  "bytes": 361339,
-  "capturado_utc": "2026-12-29T12:23:05"
+  "last_modified": "Tue, 29 Dec 2026 22:16:55 GMT",
+  "bytes": 360000,
+  "capturado_utc": "2026-12-30T01:34:14"
  }
 }
