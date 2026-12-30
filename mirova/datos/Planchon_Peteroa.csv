@@ -2150,3 +2150,5 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-29T07:30:00,357040,Planchon-Peteroa,MODIS,0,0.00,1,sin anomalia,2026-12-29T12:22:13,latest.php,
 2026-12-29T19:12:01,357040,Planchon-Peteroa,VIIRS375,0,0.00,1,sin anomalia,2026-12-30T01:33:36,latest.php,
 2026-12-29T19:12:01,357040,Planchon-Peteroa,VIIRS750,0,0.00,1,sin anomalia,2026-12-30T01:33:36,latest.php,
+2026-12-30T05:36:02,357040,Planchon-Peteroa,VIIRS375,0.18,2.02,1,muy baja,2026-12-30T08:37:43,latest.php,
+2026-12-30T05:36:02,357040,Planchon-Peteroa,VIIRS750,0,0.00,1,sin anomalia,2026-12-30T08:37:43,latest.php,
