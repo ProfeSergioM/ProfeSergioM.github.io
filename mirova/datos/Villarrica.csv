@@ -5600,3 +5600,5 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-30T06:36:01,357120,Villarrica,VIIRS375,0,0.00,1,sin anomalia,2026-12-30T16:32:26,latest.php,
 2026-12-30T06:36:01,357120,Villarrica,VIIRS750,0,0.00,1,sin anomalia,2026-12-30T16:32:26,latest.php,
 2026-12-30T08:10:00,357120,Villarrica,MODIS,0,0.00,1,sin anomalia,2026-12-30T16:32:26,latest.php,
+2026-12-30T19:36:02,357120,Villarrica,VIIRS375,0,0.00,1,sin anomalia,2026-12-30T22:26:38,latest.php,
+2026-12-30T19:36:02,357120,Villarrica,VIIRS750,0,0.00,1,sin anomalia,2026-12-30T22:26:38,latest.php,

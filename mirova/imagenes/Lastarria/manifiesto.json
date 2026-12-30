@@ -1,21 +1,21 @@
 {
  "Lastarria_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lastarria/Lastarria_COMB_VRP.png",
-  "last_modified": "Wed, 30 Dec 2026 10:03:53 GMT",
-  "bytes": 147019,
-  "capturado_utc": "2026-12-30T16:32:45"
+  "last_modified": "Wed, 30 Dec 2026 21:45:04 GMT",
+  "bytes": 146203,
+  "capturado_utc": "2026-12-30T22:26:53"
  },
  "Lastarria_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lastarria/Lastarria_COMB_logVRP.png",
-  "last_modified": "Wed, 30 Dec 2026 10:03:55 GMT",
-  "bytes": 164214,
-  "capturado_utc": "2026-12-30T16:32:46"
+  "last_modified": "Wed, 30 Dec 2026 21:45:06 GMT",
+  "bytes": 163884,
+  "capturado_utc": "2026-12-30T22:26:54"
  },
  "Lastarria_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Lastarria/Lastarria_COMB_Dist.png",
-  "last_modified": "Wed, 30 Dec 2026 10:04:00 GMT",
-  "bytes": 131248,
-  "capturado_utc": "2026-12-30T16:32:48"
+  "last_modified": "Wed, 30 Dec 2026 21:45:12 GMT",
+  "bytes": 130457,
+  "capturado_utc": "2026-12-30T22:26:55"
  },
  "Lastarria_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Lastarria/Lastarria_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Lastarria_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Lastarria/Lastarria_VIIRS750_Latest10NTI.png",
-  "last_modified": "Wed, 30 Dec 2026 09:13:45 GMT",
-  "bytes": 243826,
-  "capturado_utc": "2026-12-30T16:32:50"
+  "last_modified": "Wed, 30 Dec 2026 21:44:58 GMT",
+  "bytes": 245180,
+  "capturado_utc": "2026-12-30T22:26:57"
  },
  "Lastarria_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Lastarria/Lastarria_VIIRS375_Latest10NTI.png",
-  "last_modified": "Wed, 30 Dec 2026 09:18:01 GMT",
-  "bytes": 391311,
-  "capturado_utc": "2026-12-30T16:32:52"
+  "last_modified": "Wed, 30 Dec 2026 21:44:40 GMT",
+  "bytes": 384932,
+  "capturado_utc": "2026-12-30T22:26:58"
  }
 }
