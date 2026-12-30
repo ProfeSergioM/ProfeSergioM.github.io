@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-30T08:40:12",
+ "generado_utc": "2026-12-30T16:34:55",
  "dias_ventana": 30,
  "volcanes": {
   "Isluga": {
@@ -7,16 +7,16 @@
    "archivo_csv": "datos/Isluga.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=355030",
    "limite_km": 5.0,
-   "lecturas_totales": 5119,
+   "lecturas_totales": 5122,
    "lecturas_firms": 26,
-   "lecturas_ventana": 118,
-   "anomalias_ventana": 8,
+   "lecturas_ventana": 121,
+   "anomalias_ventana": 9,
    "detecciones_fuera_radio_ventana": 5,
    "ultima_anomalia": {
-    "fecha_utc": "2026-12-26T05:06:02",
-    "vrp_mw": 0.14,
+    "fecha_utc": "2026-12-30T06:30:01",
+    "vrp_mw": 0.08,
     "sensor": "VIIRS375",
-    "distancia_km": 0.84
+    "distancia_km": 0.53
    },
    "maximo_ventana": {
     "fecha_utc": "2026-12-17T05:30:01",
@@ -30,16 +30,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:30:02",
-     "lecturas": 4862
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 4863
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:30:02",
-     "lecturas": 119
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 120
     },
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-28T20:35:00",
-     "lecturas": 112
+     "ultima_lectura_utc": "2026-12-30T08:05:00",
+     "lecturas": 113
     }
    },
    "figuras": [
@@ -57,9 +57,9 @@
    "archivo_csv": "datos/Lascar.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=355100",
    "limite_km": 5.0,
-   "lecturas_totales": 10510,
+   "lecturas_totales": 10513,
    "lecturas_firms": 130,
-   "lecturas_ventana": 121,
+   "lecturas_ventana": 124,
    "anomalias_ventana": 16,
    "detecciones_fuera_radio_ventana": 5,
    "ultima_anomalia": {
@@ -80,16 +80,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:25:00",
-     "lecturas": 5164
+     "ultima_lectura_utc": "2026-12-30T08:05:00",
+     "lecturas": 5165
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:30:02",
-     "lecturas": 4888
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 4889
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:30:02",
-     "lecturas": 328
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 329
     }
    },
    "figuras": [
@@ -107,9 +107,9 @@
    "archivo_csv": "datos/Lastarria.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=355120",
    "limite_km": 3.0,
-   "lecturas_totales": 5723,
+   "lecturas_totales": 5726,
    "lecturas_firms": 1,
-   "lecturas_ventana": 120,
+   "lecturas_ventana": 123,
    "anomalias_ventana": 10,
    "detecciones_fuera_radio_ventana": 7,
    "ultima_anomalia": {
@@ -130,16 +130,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:25:00",
-     "lecturas": 142
+     "ultima_lectura_utc": "2026-12-30T08:05:00",
+     "lecturas": 143
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:30:02",
-     "lecturas": 5460
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 5461
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:30:02",
-     "lecturas": 120
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 121
     }
    },
    "figuras": [
@@ -157,14 +157,14 @@
    "archivo_csv": "datos/Tupungatito.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357010",
    "limite_km": 7.0,
-   "lecturas_totales": 371,
+   "lecturas_totales": 374,
    "lecturas_firms": 0,
-   "lecturas_ventana": 128,
-   "anomalias_ventana": 2,
+   "lecturas_ventana": 131,
+   "anomalias_ventana": 3,
    "detecciones_fuera_radio_ventana": 2,
    "ultima_anomalia": {
-    "fecha_utc": "2026-12-26T05:12:02",
-    "vrp_mw": 0.16,
+    "fecha_utc": "2026-12-30T06:30:01",
+    "vrp_mw": 0.13,
     "sensor": "VIIRS375",
     "distancia_km": 5.21
    },
@@ -180,16 +180,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 123
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 124
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 122
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 123
     },
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:30:00",
-     "lecturas": 126
+     "ultima_lectura_utc": "2026-12-30T08:05:00",
+     "lecturas": 127
     }
    },
    "figuras": [
@@ -207,14 +207,14 @@
    "archivo_csv": "datos/Planchon_Peteroa.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357040",
    "limite_km": 3.0,
-   "lecturas_totales": 2153,
+   "lecturas_totales": 2156,
    "lecturas_firms": 20,
-   "lecturas_ventana": 126,
-   "anomalias_ventana": 4,
+   "lecturas_ventana": 129,
+   "anomalias_ventana": 5,
    "detecciones_fuera_radio_ventana": 2,
    "ultima_anomalia": {
-    "fecha_utc": "2026-12-30T05:36:02",
-    "vrp_mw": 0.18,
+    "fecha_utc": "2026-12-30T06:30:01",
+    "vrp_mw": 0.1,
     "sensor": "VIIRS375",
     "distancia_km": 2.02
    },
@@ -230,16 +230,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 1773
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 1774
     },
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:30:00",
-     "lecturas": 189
+     "ultima_lectura_utc": "2026-12-30T08:10:00",
+     "lecturas": 190
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 171
+     "ultima_lectura_utc": "2026-12-30T06:30:01",
+     "lecturas": 172
     }
    },
    "figuras": [
@@ -257,16 +257,16 @@
    "archivo_csv": "datos/Nevados_de_Chillan.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357070",
    "limite_km": 5.0,
-   "lecturas_totales": 5614,
-   "lecturas_firms": 196,
-   "lecturas_ventana": 129,
-   "anomalias_ventana": 57,
+   "lecturas_totales": 5619,
+   "lecturas_firms": 198,
+   "lecturas_ventana": 132,
+   "anomalias_ventana": 60,
    "detecciones_fuera_radio_ventana": 2,
    "ultima_anomalia": {
-    "fecha_utc": "2026-12-30T05:36:02",
-    "vrp_mw": 9.57,
-    "sensor": "VIIRS375",
-    "distancia_km": 1.68
+    "fecha_utc": "2026-12-30T08:10:00",
+    "vrp_mw": 25.04,
+    "sensor": "MODIS",
+    "distancia_km": 1.41
    },
    "maximo_ventana": {
     "fecha_utc": "2026-12-26T06:06:01",
@@ -275,24 +275,24 @@
     "clasificacion": "alta"
    },
    "tendencia": "en aumento",
-   "firms_ventana": 66,
+   "firms_ventana": 68,
    "firms_ultima": {
-    "fecha_utc": "2026-12-30T05:37:00",
-    "frp_mw": 25.37
+    "fecha_utc": "2026-12-30T08:09:00",
+    "frp_mw": 20.16
    },
    "firms_maximo_mw": 114.6,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:30:00",
-     "lecturas": 1501
+     "ultima_lectura_utc": "2026-12-30T08:10:00",
+     "lecturas": 1502
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 3060
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 3061
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 857
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 858
     }
    },
    "figuras": [
@@ -310,9 +310,9 @@
    "archivo_csv": "datos/Copahue.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357090",
    "limite_km": 4.0,
-   "lecturas_totales": 4557,
+   "lecturas_totales": 4560,
    "lecturas_firms": 10,
-   "lecturas_ventana": 133,
+   "lecturas_ventana": 136,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 0,
    "ultima_anomalia": null,
@@ -323,16 +323,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:30:00",
-     "lecturas": 747
+     "ultima_lectura_utc": "2026-12-30T08:10:00",
+     "lecturas": 748
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 3500
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 3501
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 300
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 301
     }
    },
    "figuras": [
@@ -350,9 +350,9 @@
    "archivo_csv": "datos/Llaima.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357110",
    "limite_km": 5.0,
-   "lecturas_totales": 1130,
+   "lecturas_totales": 1133,
    "lecturas_firms": 11,
-   "lecturas_ventana": 132,
+   "lecturas_ventana": 135,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 0,
    "ultima_anomalia": null,
@@ -363,16 +363,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:30:00",
-     "lecturas": 547
+     "ultima_lectura_utc": "2026-12-30T08:10:00",
+     "lecturas": 548
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 425
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 426
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 147
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 148
     }
    },
    "figuras": [
@@ -390,9 +390,9 @@
    "archivo_csv": "datos/Villarrica.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357120",
    "limite_km": 5.0,
-   "lecturas_totales": 5598,
+   "lecturas_totales": 5601,
    "lecturas_firms": 10,
-   "lecturas_ventana": 132,
+   "lecturas_ventana": 135,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 1,
    "ultima_anomalia": null,
@@ -403,16 +403,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T07:30:00",
-     "lecturas": 2680
+     "ultima_lectura_utc": "2026-12-30T08:10:00",
+     "lecturas": 2681
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 785
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 786
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 2123
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 2124
     }
    },
    "figuras": [
@@ -430,9 +430,9 @@
    "archivo_csv": "datos/Puyehue_Cordon_Caulle.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=357150",
    "limite_km": 20.0,
-   "lecturas_totales": 5864,
+   "lecturas_totales": 5867,
    "lecturas_firms": 0,
-   "lecturas_ventana": 130,
+   "lecturas_ventana": 133,
    "anomalias_ventana": 3,
    "detecciones_fuera_radio_ventana": 1,
    "ultima_anomalia": {
@@ -453,16 +453,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T09:10:00",
-     "lecturas": 645
+     "ultima_lectura_utc": "2026-12-30T08:10:00",
+     "lecturas": 646
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 478
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 479
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 4741
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 4742
     }
    },
    "figuras": [
@@ -480,9 +480,9 @@
    "archivo_csv": "datos/Chaiten.csv",
    "url_mirova": "https://www.mirovaweb.it/NRT/volcanoDetails_MIR.php?volcano_id=358041",
    "limite_km": 5.0,
-   "lecturas_totales": 6188,
+   "lecturas_totales": 6191,
    "lecturas_firms": 0,
-   "lecturas_ventana": 131,
+   "lecturas_ventana": 134,
    "anomalias_ventana": 0,
    "detecciones_fuera_radio_ventana": 0,
    "ultima_anomalia": null,
@@ -493,16 +493,16 @@
    "firms_maximo_mw": null,
    "sensores": {
     "MODIS": {
-     "ultima_lectura_utc": "2026-12-29T09:10:00",
-     "lecturas": 2659
+     "ultima_lectura_utc": "2026-12-30T08:10:00",
+     "lecturas": 2660
     },
     "VIIRS375": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 3091
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 3092
     },
     "VIIRS750": {
-     "ultima_lectura_utc": "2026-12-30T05:36:02",
-     "lecturas": 438
+     "ultima_lectura_utc": "2026-12-30T06:36:01",
+     "lecturas": 439
     }
    },
    "figuras": [
