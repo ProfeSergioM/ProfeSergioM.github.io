@@ -5628,3 +5628,4 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-31T06:12:01,357070,Nevados de Chillan,VIIRS375,16.98,1.88,1,moderada,2026-12-31T10:38:45,latest.php,
 2026-12-31T06:12:01,357070,Nevados de Chillan,VIIRS750,25.77,1.06,1,moderada,2026-12-31T10:38:45,latest.php,
 2026-12-31T06:16:00,357070,Nevados de Chillan,VIIRS375,56.95,0.24,1,moderada,2026-12-31T10:40:17,firms,
+2026-12-31T08:45:00,357070,Nevados de Chillan,MODIS,29.31,3.16,1,moderada,2026-12-31T18:38:33,latest.php,

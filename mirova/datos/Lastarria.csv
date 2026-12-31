@@ -5730,3 +5730,4 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2026-12-30T20:10:00,355120,Lastarria,MODIS,0,0.00,1,sin anomalia,2026-12-31T03:01:48,latest.php,
 2026-12-31T06:12:01,355120,Lastarria,VIIRS375,0.06,2.40,1,muy baja,2026-12-31T10:38:45,latest.php,
 2026-12-31T06:12:01,355120,Lastarria,VIIRS750,0,0.00,1,sin anomalia,2026-12-31T10:38:45,latest.php,
+2026-12-31T08:45:00,355120,Lastarria,MODIS,0,0.00,1,sin anomalia,2026-12-31T18:38:33,latest.php,
