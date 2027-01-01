@@ -1,21 +1,21 @@
 {
  "Chaiten_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_VRP.png",
-  "last_modified": "Thu, 31 Dec 2026 23:00:27 GMT",
-  "bytes": 103678,
-  "capturado_utc": "2027-01-01T00:23:13"
+  "last_modified": "Fri, 01 Jan 2027 07:25:05 GMT",
+  "bytes": 103222,
+  "capturado_utc": "2027-01-01T07:37:04"
  },
  "Chaiten_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_logVRP.png",
-  "last_modified": "Thu, 31 Dec 2026 23:00:29 GMT",
-  "bytes": 136988,
-  "capturado_utc": "2027-01-01T00:23:15"
+  "last_modified": "Fri, 01 Jan 2027 07:25:07 GMT",
+  "bytes": 136726,
+  "capturado_utc": "2027-01-01T07:37:05"
  },
  "Chaiten_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Chaiten/Chaiten_COMB_Dist.png",
-  "last_modified": "Thu, 31 Dec 2026 23:00:35 GMT",
-  "bytes": 105316,
-  "capturado_utc": "2027-01-01T00:23:16"
+  "last_modified": "Fri, 01 Jan 2027 07:25:13 GMT",
+  "bytes": 104323,
+  "capturado_utc": "2027-01-01T07:37:06"
  },
  "Chaiten_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Chaiten/Chaiten_MODIS_Latest10NTI.png",
@@ -25,14 +25,14 @@
  },
  "Chaiten_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Chaiten/Chaiten_VIIRS750_Latest10NTI.png",
-  "last_modified": "Thu, 31 Dec 2026 23:00:21 GMT",
-  "bytes": 234092,
-  "capturado_utc": "2027-01-01T00:23:19"
+  "last_modified": "Fri, 01 Jan 2027 07:24:58 GMT",
+  "bytes": 54107,
+  "capturado_utc": "2027-01-01T07:37:08"
  },
  "Chaiten_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Chaiten/Chaiten_VIIRS375_Latest10NTI.png",
-  "last_modified": "Thu, 31 Dec 2026 22:58:09 GMT",
-  "bytes": 384718,
-  "capturado_utc": "2027-01-01T00:23:20"
+  "last_modified": "Fri, 01 Jan 2027 07:19:39 GMT",
+  "bytes": 71513,
+  "capturado_utc": "2027-01-01T07:37:09"
  }
 }
