@@ -1,38 +1,38 @@
 {
  "Tupungatito_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Tupungatito/Tupungatito_COMB_VRP.png",
-  "last_modified": "Thu, 31 Dec 2026 10:44:26 GMT",
-  "bytes": 140095,
-  "capturado_utc": "2026-12-31T18:38:57"
+  "last_modified": "Thu, 31 Dec 2026 22:32:00 GMT",
+  "bytes": 139581,
+  "capturado_utc": "2027-01-01T00:22:16"
  },
  "Tupungatito_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Tupungatito/Tupungatito_COMB_logVRP.png",
-  "last_modified": "Thu, 31 Dec 2026 10:44:28 GMT",
-  "bytes": 168438,
-  "capturado_utc": "2026-12-31T18:38:58"
+  "last_modified": "Thu, 31 Dec 2026 22:32:02 GMT",
+  "bytes": 168059,
+  "capturado_utc": "2027-01-01T00:22:18"
  },
  "Tupungatito_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/Tupungatito/Tupungatito_COMB_Dist.png",
-  "last_modified": "Thu, 31 Dec 2026 10:44:33 GMT",
-  "bytes": 132203,
-  "capturado_utc": "2026-12-31T18:39:00"
+  "last_modified": "Thu, 31 Dec 2026 22:32:07 GMT",
+  "bytes": 131546,
+  "capturado_utc": "2027-01-01T00:22:19"
  },
  "Tupungatito_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/Tupungatito/Tupungatito_MODIS_Latest10NTI.png",
-  "last_modified": "Thu, 31 Dec 2026 10:44:20 GMT",
-  "bytes": 100635,
-  "capturado_utc": "2026-12-31T18:39:01"
+  "last_modified": "Thu, 31 Dec 2026 22:31:54 GMT",
+  "bytes": 99606,
+  "capturado_utc": "2027-01-01T00:22:20"
  },
  "Tupungatito_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/Tupungatito/Tupungatito_VIIRS750_Latest10NTI.png",
-  "last_modified": "Thu, 31 Dec 2026 08:42:16 GMT",
-  "bytes": 244263,
-  "capturado_utc": "2026-12-31T10:39:19"
+  "last_modified": "Thu, 31 Dec 2026 22:15:16 GMT",
+  "bytes": 259492,
+  "capturado_utc": "2027-01-01T00:22:22"
  },
  "Tupungatito_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/Tupungatito/Tupungatito_VIIRS375_Latest10NTI.png",
-  "last_modified": "Thu, 31 Dec 2026 08:42:43 GMT",
-  "bytes": 373105,
-  "capturado_utc": "2026-12-31T10:39:21"
+  "last_modified": "Thu, 31 Dec 2026 22:25:48 GMT",
+  "bytes": 376879,
+  "capturado_utc": "2027-01-01T00:22:23"
  }
 }
