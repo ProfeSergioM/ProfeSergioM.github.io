@@ -5642,3 +5642,7 @@ fecha_utc,volcano_id,volcan,sensor,vrp_mw,distancia_km,dentro_radio,clasificacio
 2027-01-01T06:36:02,357070,Nevados de Chillan,VIIRS750,24.03,2.37,1,moderada,2027-01-01T16:04:03,latest.php,
 2027-01-01T06:41:00,357070,Nevados de Chillan,VIIRS375,45.75,0.34,1,moderada,2027-01-01T16:05:10,firms,
 2027-01-01T07:45:00,357070,Nevados de Chillan,MODIS,19.04,2.24,1,moderada,2027-01-01T16:04:03,latest.php,
+2027-01-01T18:17:00,357070,Nevados de Chillan,VIIRS375,26.25,0.53,1,moderada,2027-01-01T22:14:06,firms,
+2027-01-01T19:00:02,357070,Nevados de Chillan,VIIRS375,0,0.00,1,sin anomalia,2027-01-01T22:12:40,latest.php,
+2027-01-01T19:00:02,357070,Nevados de Chillan,VIIRS750,15.43,0.75,1,moderada,2027-01-01T22:12:40,latest.php,
+2027-01-01T19:02:00,357070,Nevados de Chillan,VIIRS375,21.76,0.61,1,moderada,2027-01-01T22:14:06,firms,
