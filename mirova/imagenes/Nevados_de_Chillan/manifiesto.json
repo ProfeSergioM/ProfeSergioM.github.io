@@ -1,38 +1,38 @@
 {
  "Nevados_de_Chillan_COMB_VRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/ChillanNevadosde/ChillanNevadosde_COMB_VRP.png",
-  "last_modified": "Fri, 01 Jan 2027 21:33:02 GMT",
-  "bytes": 123001,
-  "capturado_utc": "2027-01-01T22:13:22"
+  "last_modified": "Sat, 02 Jan 2027 08:59:33 GMT",
+  "bytes": 125579,
+  "capturado_utc": "2027-01-02T10:13:00"
  },
  "Nevados_de_Chillan_COMB_logVRP.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/ChillanNevadosde/ChillanNevadosde_COMB_logVRP.png",
-  "last_modified": "Fri, 01 Jan 2027 21:33:06 GMT",
-  "bytes": 160078,
-  "capturado_utc": "2027-01-01T22:13:23"
+  "last_modified": "Sat, 02 Jan 2027 08:59:39 GMT",
+  "bytes": 162301,
+  "capturado_utc": "2027-01-02T10:13:02"
  },
  "Nevados_de_Chillan_COMB_Dist.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/COMB/VOLCANOES/ChillanNevadosde/ChillanNevadosde_COMB_Dist.png",
-  "last_modified": "Fri, 01 Jan 2027 21:33:13 GMT",
-  "bytes": 121090,
-  "capturado_utc": "2027-01-01T22:13:24"
+  "last_modified": "Sat, 02 Jan 2027 08:59:45 GMT",
+  "bytes": 122592,
+  "capturado_utc": "2027-01-02T10:13:03"
  },
  "Nevados_de_Chillan_MODIS_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/MODIS/VOLCANOES/ChillanNevadosde/ChillanNevadosde_MODIS_Latest10NTI.png",
-  "last_modified": "Fri, 01 Jan 2027 09:28:15 GMT",
-  "bytes": 40937,
-  "capturado_utc": "2027-01-01T16:04:38"
+  "last_modified": "Fri, 01 Jan 2027 23:14:25 GMT",
+  "bytes": 45476,
+  "capturado_utc": "2027-01-02T10:13:04"
  },
  "Nevados_de_Chillan_VIIRS750_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS750/VOLCANOES/ChillanNevadosde/ChillanNevadosde_VIIRS750_Latest10NTI.png",
-  "last_modified": "Fri, 01 Jan 2027 21:32:54 GMT",
-  "bytes": 136270,
-  "capturado_utc": "2027-01-01T22:13:27"
+  "last_modified": "Sat, 02 Jan 2027 08:59:23 GMT",
+  "bytes": 198753,
+  "capturado_utc": "2027-01-02T10:13:05"
  },
  "Nevados_de_Chillan_VIIRS375_Latest10NTI.png": {
   "url": "https://www.mirovaweb.it/OUTPUTweb/MIROVA/VIIRS375/VOLCANOES/ChillanNevadosde/ChillanNevadosde_VIIRS375_Latest10NTI.png",
-  "last_modified": "Fri, 01 Jan 2027 21:31:21 GMT",
-  "bytes": 213488,
-  "capturado_utc": "2027-01-01T22:13:28"
+  "last_modified": "Sat, 02 Jan 2027 08:58:25 GMT",
+  "bytes": 321073,
+  "capturado_utc": "2027-01-02T10:13:06"
  }
 }
